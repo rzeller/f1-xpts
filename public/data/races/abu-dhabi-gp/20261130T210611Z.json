@@ -1,0 +1,6164 @@
+{
+  "meta": {
+    "generated_at": "2026-11-30T21:06:11.736956+00:00",
+    "race": "Abu Dhabi Grand Prix",
+    "date": "2026-12-06",
+    "is_sprint": false,
+    "model": "plackett-luce",
+    "n_simulations": 50000,
+    "devig_method": "shin",
+    "fit_loss": 0.17296908224087276,
+    "fit_converged": false,
+    "fit_loss_sprint": null,
+    "fit_converged_sprint": null,
+    "run_type": "lead_up_daily",
+    "correlation": {
+      "sigma_team": 0.6634,
+      "sigma_drv_base": 0.7,
+      "sigma_global": 3.0,
+      "sigma_dnf": 0.3285,
+      "chaos_model": "lomax",
+      "chaos_alpha": 2.0,
+      "chaos_p_moderate": 0.3,
+      "chaos_p_severe": 0.05
+    },
+    "raw_odds": {
+      "race": {
+        "win": {
+          "Max Verstappen": 175.0,
+          "Kimi Antonelli": 200.0,
+          "Lando Norris": 800.0,
+          "George Russell": 800.0,
+          "Charles Leclerc": 1800.0,
+          "Lewis Hamilton": 1800.0,
+          "Isack Hadjar": 1800.0,
+          "Oscar Piastri": 1800.0,
+          "Liam Lawson": 50000.0,
+          "Pierre Gasly": 50000.0,
+          "Arvid Lindblad": 50000.0,
+          "Franco Colapinto": 75000.0,
+          "Nico Hulkenberg": 100000.0,
+          "Oliver Bearman": 100000.0,
+          "Gabriel Bortoleto": 100000.0,
+          "Rafael Camara": 150000.0,
+          "Fernando Alonso": 150000.0,
+          "Alex Albon": 150000.0,
+          "Carlos Sainz": 150000.0,
+          "Lance Stroll": 250000.0,
+          "Sergio Perez": 300000.0,
+          "Valtteri Bottas": 300000.0
+        },
+        "podium": {
+          "Kimi Antonelli": -400.0,
+          "Max Verstappen": -400.0,
+          "Lando Norris": 110.0,
+          "George Russell": 120.0,
+          "Lewis Hamilton": 350.0,
+          "Isack Hadjar": 350.0,
+          "Charles Leclerc": 350.0,
+          "Oscar Piastri": 350.0,
+          "Arvid Lindblad": 8000.0,
+          "Liam Lawson": 8000.0,
+          "Pierre Gasly": 25000.0,
+          "Alex Albon": 45000.0,
+          "Franco Colapinto": 45000.0,
+          "Carlos Sainz": 45000.0,
+          "Rafael Camara": 45000.0,
+          "Fernando Alonso": 45000.0,
+          "Gabriel Bortoleto": 45000.0,
+          "Oliver Bearman": 45000.0,
+          "Nico Hulkenberg": 45000.0,
+          "Lance Stroll": 50000.0,
+          "Valtteri Bottas": 75000.0,
+          "Sergio Perez": 75000.0
+        },
+        "top6": {
+          "Kimi Antonelli": -1400.0,
+          "Max Verstappen": -1400.0,
+          "George Russell": -800.0,
+          "Lando Norris": -800.0,
+          "Oscar Piastri": -500.0,
+          "Lewis Hamilton": -175.0,
+          "Charles Leclerc": -175.0,
+          "Isack Hadjar": -120.0,
+          "Liam Lawson": 500.0,
+          "Arvid Lindblad": 700.0,
+          "Pierre Gasly": 800.0,
+          "Franco Colapinto": 1400.0,
+          "Gabriel Bortoleto": 2000.0,
+          "Nico Hulkenberg": 2000.0,
+          "Oliver Bearman": 2500.0,
+          "Rafael Camara": 3300.0,
+          "Alex Albon": 4000.0,
+          "Carlos Sainz": 4000.0,
+          "Lance Stroll": 10000.0,
+          "Fernando Alonso": 10000.0,
+          "Sergio Perez": 25000.0,
+          "Valtteri Bottas": 25000.0
+        },
+        "top10": {
+          "Kimi Antonelli": -1600.0,
+          "Max Verstappen": -1600.0,
+          "George Russell": -1400.0,
+          "Lando Norris": -1400.0,
+          "Oscar Piastri": -1200.0,
+          "Lewis Hamilton": -1000.0,
+          "Charles Leclerc": -1000.0,
+          "Isack Hadjar": -900.0,
+          "Liam Lawson": -250.0,
+          "Arvid Lindblad": -200.0,
+          "Pierre Gasly": -125.0,
+          "Franco Colapinto": 150.0,
+          "Gabriel Bortoleto": 225.0,
+          "Nico Hulkenberg": 250.0,
+          "Oliver Bearman": 275.0,
+          "Rafael Camara": 800.0,
+          "Alex Albon": 1000.0,
+          "Carlos Sainz": 1000.0,
+          "Fernando Alonso": 2000.0,
+          "Lance Stroll": 2500.0,
+          "Valtteri Bottas": 5000.0,
+          "Sergio Perez": 5000.0
+        },
+        "dnf": {
+          "Lance Stroll": -225.0,
+          "Fernando Alonso": 120.0,
+          "Valtteri Bottas": 175.0,
+          "Sergio Perez": 400.0,
+          "Rafael Camara": 400.0,
+          "Alex Albon": 450.0,
+          "Oliver Bearman": 450.0,
+          "Carlos Sainz": 500.0,
+          "Franco Colapinto": 500.0,
+          "Nico Hulkenberg": 500.0,
+          "Pierre Gasly": 550.0,
+          "Arvid Lindblad": 600.0,
+          "Liam Lawson": 600.0,
+          "Gabriel Bortoleto": 600.0,
+          "Isack Hadjar": 650.0,
+          "Lewis Hamilton": 700.0,
+          "Charles Leclerc": 700.0,
+          "Lando Norris": 700.0,
+          "George Russell": 700.0,
+          "Oscar Piastri": 700.0,
+          "Kimi Antonelli": 750.0,
+          "Max Verstappen": 750.0
+        }
+      }
+    }
+  },
+  "teams": [
+    {
+      "id": "mercedes",
+      "name": "Mercedes",
+      "color": "#27F4D2"
+    },
+    {
+      "id": "mclaren",
+      "name": "McLaren",
+      "color": "#FF8000"
+    },
+    {
+      "id": "red_bull",
+      "name": "Red Bull",
+      "color": "#3671C6"
+    },
+    {
+      "id": "ferrari",
+      "name": "Ferrari",
+      "color": "#E8002D"
+    },
+    {
+      "id": "rb",
+      "name": "RB",
+      "color": "#6692FF"
+    },
+    {
+      "id": "audi",
+      "name": "Audi",
+      "color": "#52E252"
+    },
+    {
+      "id": "haas",
+      "name": "Haas",
+      "color": "#B6BABD"
+    },
+    {
+      "id": "alpine",
+      "name": "Alpine",
+      "color": "#FF87BC"
+    },
+    {
+      "id": "williams",
+      "name": "Williams",
+      "color": "#64C4FF"
+    },
+    {
+      "id": "cadillac",
+      "name": "Cadillac",
+      "color": "#C0C0C0"
+    },
+    {
+      "id": "aston_martin",
+      "name": "Aston Martin",
+      "color": "#229971"
+    }
+  ],
+  "scoring": {
+    "race": {
+      "1": 25,
+      "2": 18,
+      "3": 15,
+      "4": 12,
+      "5": 10,
+      "6": 8,
+      "7": 6,
+      "8": 4,
+      "9": 2,
+      "10": 1
+    },
+    "sprint": {
+      "1": 8,
+      "2": 7,
+      "3": 6,
+      "4": 5,
+      "5": 4,
+      "6": 3,
+      "7": 2,
+      "8": 1
+    },
+    "dnf_penalty": -10,
+    "exact_bonus": 10
+  },
+  "drivers": [
+    {
+      "name": "Max Verstappen",
+      "abbr": "VER",
+      "team_idx": 2,
+      "lambda": 5.782936103377329,
+      "sigma_drv": 1.0,
+      "chaos_alpha": null,
+      "p_dnf": 0.11176470588235293,
+      "ep_race": 14.0,
+      "ep_sprint": 0.0,
+      "ep_total": 14.0,
+      "std_dev": 11.4,
+      "p_win": 0.3422,
+      "p_podium": 0.6309,
+      "p_top6": 0.7745,
+      "p_top10": 0.8297,
+      "p_no_points": 0.0541,
+      "position_distribution": [
+        0.3422,
+        0.18512,
+        0.1036,
+        0.06374,
+        0.04484,
+        0.03504,
+        0.02292,
+        0.01504,
+        0.00966,
+        0.00754,
+        0.00606,
+        0.00518,
+        0.00452,
+        0.00442,
+        0.0054,
+        0.00628,
+        0.00696,
+        0.00578,
+        0.0049,
+        0.00284,
+        0.00146,
+        0.0003,
+        0.1162
+      ]
+    },
+    {
+      "name": "Andrea Kimi Antonelli",
+      "abbr": "ANT",
+      "team_idx": 0,
+      "lambda": 5.658602127496949,
+      "sigma_drv": 1.0,
+      "chaos_alpha": null,
+      "p_dnf": 0.11176470588235293,
+      "ep_race": 13.49,
+      "ep_sprint": 0.0,
+      "ep_total": 13.49,
+      "std_dev": 11.33,
+      "p_win": 0.3086,
+      "p_podium": 0.6114,
+      "p_top6": 0.7638,
+      "p_top10": 0.8219,
+      "p_no_points": 0.0599,
+      "position_distribution": [
+        0.30862,
+        0.19696,
+        0.10584,
+        0.06644,
+        0.04922,
+        0.03672,
+        0.0255,
+        0.01616,
+        0.01012,
+        0.00634,
+        0.0059,
+        0.00498,
+        0.00514,
+        0.00498,
+        0.00692,
+        0.00644,
+        0.00718,
+        0.00726,
+        0.00558,
+        0.00366,
+        0.0014,
+        0.00044,
+        0.1182
+      ]
+    },
+    {
+      "name": "George Russell",
+      "abbr": "RUS",
+      "team_idx": 0,
+      "lambda": 4.411453691812142,
+      "sigma_drv": 1.0,
+      "chaos_alpha": null,
+      "p_dnf": 0.11875,
+      "ep_race": 9.85,
+      "ep_sprint": 0.0,
+      "ep_total": 9.85,
+      "std_dev": 9.92,
+      "p_win": 0.1005,
+      "p_podium": 0.4136,
+      "p_top6": 0.7036,
+      "p_top10": 0.7993,
+      "p_no_points": 0.0753,
+      "position_distribution": [
+        0.10048,
+        0.15574,
+        0.15742,
+        0.1266,
+        0.09524,
+        0.06814,
+        0.04544,
+        0.02598,
+        0.0146,
+        0.00966,
+        0.00896,
+        0.00718,
+        0.0072,
+        0.00672,
+        0.00784,
+        0.00764,
+        0.0092,
+        0.00826,
+        0.00682,
+        0.00336,
+        0.00178,
+        0.00036,
+        0.12538
+      ]
+    },
+    {
+      "name": "Lando Norris",
+      "abbr": "NOR",
+      "team_idx": 1,
+      "lambda": 4.306961732225793,
+      "sigma_drv": 1.0,
+      "chaos_alpha": null,
+      "p_dnf": 0.11875,
+      "ep_race": 9.74,
+      "ep_sprint": 0.0,
+      "ep_total": 9.74,
+      "std_dev": 9.88,
+      "p_win": 0.1013,
+      "p_podium": 0.3997,
+      "p_top6": 0.6985,
+      "p_top10": 0.8003,
+      "p_no_points": 0.0753,
+      "position_distribution": [
+        0.10132,
+        0.145,
+        0.15336,
+        0.12994,
+        0.09968,
+        0.0692,
+        0.04644,
+        0.02736,
+        0.01704,
+        0.01092,
+        0.00874,
+        0.0077,
+        0.00674,
+        0.00704,
+        0.00814,
+        0.00816,
+        0.00832,
+        0.00832,
+        0.00648,
+        0.00364,
+        0.00168,
+        0.00032,
+        0.12446
+      ]
+    },
+    {
+      "name": "Oscar Piastri",
+      "abbr": "PIA",
+      "team_idx": 1,
+      "lambda": 3.6034353659125076,
+      "sigma_drv": 1.0,
+      "chaos_alpha": null,
+      "p_dnf": 0.11875,
+      "ep_race": 8.02,
+      "ep_sprint": 0.0,
+      "ep_total": 8.02,
+      "std_dev": 8.95,
+      "p_win": 0.0461,
+      "p_podium": 0.2691,
+      "p_top6": 0.6504,
+      "p_top10": 0.7898,
+      "p_no_points": 0.0848,
+      "position_distribution": [
+        0.04606,
+        0.09302,
+        0.13004,
+        0.14422,
+        0.1319,
+        0.10512,
+        0.06774,
+        0.03682,
+        0.0208,
+        0.01408,
+        0.01002,
+        0.0086,
+        0.00812,
+        0.00796,
+        0.0083,
+        0.0092,
+        0.00954,
+        0.00932,
+        0.00692,
+        0.0047,
+        0.00188,
+        0.00024,
+        0.1254
+      ]
+    },
+    {
+      "name": "Isack Hadjar",
+      "abbr": "HAD",
+      "team_idx": 2,
+      "lambda": 3.394514673153665,
+      "sigma_drv": 1.0,
+      "chaos_alpha": null,
+      "p_dnf": 0.12666666666666665,
+      "ep_race": 7.32,
+      "ep_sprint": 0.0,
+      "ep_total": 7.32,
+      "std_dev": 8.85,
+      "p_win": 0.0347,
+      "p_podium": 0.2314,
+      "p_top6": 0.6186,
+      "p_top10": 0.7746,
+      "p_no_points": 0.0899,
+      "position_distribution": [
+        0.03474,
+        0.08108,
+        0.11556,
+        0.13746,
+        0.13902,
+        0.11078,
+        0.07658,
+        0.04208,
+        0.02126,
+        0.01602,
+        0.0111,
+        0.00854,
+        0.00844,
+        0.00932,
+        0.0093,
+        0.0099,
+        0.01026,
+        0.0088,
+        0.0075,
+        0.00464,
+        0.00188,
+        0.00026,
+        0.13548
+      ]
+    },
+    {
+      "name": "Lewis Hamilton",
+      "abbr": "HAM",
+      "team_idx": 3,
+      "lambda": 3.2672681338392193,
+      "sigma_drv": 1.0,
+      "chaos_alpha": null,
+      "p_dnf": 0.11875,
+      "ep_race": 7.13,
+      "ep_sprint": 0.0,
+      "ep_total": 7.13,
+      "std_dev": 8.63,
+      "p_win": 0.0323,
+      "p_podium": 0.2102,
+      "p_top6": 0.6068,
+      "p_top10": 0.7742,
+      "p_no_points": 0.0966,
+      "position_distribution": [
+        0.03234,
+        0.06974,
+        0.1081,
+        0.13718,
+        0.13972,
+        0.11972,
+        0.08122,
+        0.0447,
+        0.0251,
+        0.0164,
+        0.01272,
+        0.0101,
+        0.00946,
+        0.00868,
+        0.00918,
+        0.01126,
+        0.00992,
+        0.00994,
+        0.0077,
+        0.00528,
+        0.00194,
+        0.00038,
+        0.12922
+      ]
+    },
+    {
+      "name": "Charles Leclerc",
+      "abbr": "LEC",
+      "team_idx": 3,
+      "lambda": 3.229573992708124,
+      "sigma_drv": 1.0,
+      "chaos_alpha": null,
+      "p_dnf": 0.11875,
+      "ep_race": 7.12,
+      "ep_sprint": 0.0,
+      "ep_total": 7.12,
+      "std_dev": 8.58,
+      "p_win": 0.0327,
+      "p_podium": 0.2071,
+      "p_top6": 0.6051,
+      "p_top10": 0.7781,
+      "p_no_points": 0.0943,
+      "position_distribution": [
+        0.03272,
+        0.06782,
+        0.10652,
+        0.13412,
+        0.141,
+        0.1229,
+        0.084,
+        0.04668,
+        0.02498,
+        0.01736,
+        0.01226,
+        0.00966,
+        0.00884,
+        0.00928,
+        0.00988,
+        0.01018,
+        0.01066,
+        0.00924,
+        0.00716,
+        0.0044,
+        0.0022,
+        0.00052,
+        0.12762
+      ]
+    },
+    {
+      "name": "Liam Lawson",
+      "abbr": "LAW",
+      "team_idx": 4,
+      "lambda": 0.19888669275170645,
+      "sigma_drv": 1.0,
+      "chaos_alpha": null,
+      "p_dnf": 0.1357142857142857,
+      "ep_race": 1.82,
+      "ep_sprint": 0.0,
+      "ep_total": 1.82,
+      "std_dev": 5.95,
+      "p_win": 0.0007,
+      "p_podium": 0.0102,
+      "p_top6": 0.1742,
+      "p_top10": 0.6217,
+      "p_no_points": 0.2329,
+      "position_distribution": [
+        0.00066,
+        0.00226,
+        0.00732,
+        0.0215,
+        0.05082,
+        0.09162,
+        0.12872,
+        0.13652,
+        0.11044,
+        0.07186,
+        0.04526,
+        0.03324,
+        0.0262,
+        0.02288,
+        0.02256,
+        0.02112,
+        0.02046,
+        0.01708,
+        0.01272,
+        0.00708,
+        0.0035,
+        0.00078,
+        0.1454
+      ]
+    },
+    {
+      "name": "Arvid Lindblad",
+      "abbr": "LIN",
+      "team_idx": 4,
+      "lambda": 0.05720510941790402,
+      "sigma_drv": 1.0,
+      "chaos_alpha": null,
+      "p_dnf": 0.1357142857142857,
+      "ep_race": 1.7,
+      "ep_sprint": 0.0,
+      "ep_total": 1.7,
+      "std_dev": 5.81,
+      "p_win": 0.0004,
+      "p_podium": 0.0084,
+      "p_top6": 0.1618,
+      "p_top10": 0.6121,
+      "p_no_points": 0.2456,
+      "position_distribution": [
+        0.0004,
+        0.00188,
+        0.00608,
+        0.01878,
+        0.04548,
+        0.08914,
+        0.12546,
+        0.1356,
+        0.115,
+        0.07424,
+        0.0488,
+        0.03644,
+        0.02728,
+        0.0249,
+        0.02324,
+        0.0213,
+        0.02102,
+        0.01738,
+        0.01334,
+        0.0078,
+        0.00334,
+        0.00076,
+        0.14234
+      ]
+    },
+    {
+      "name": "Pierre Gasly",
+      "abbr": "GAS",
+      "team_idx": 7,
+      "lambda": -0.7214008983240554,
+      "sigma_drv": 1.0,
+      "chaos_alpha": null,
+      "p_dnf": 0.14615384615384616,
+      "ep_race": 0.62,
+      "ep_sprint": 0.0,
+      "ep_total": 0.62,
+      "std_dev": 5.39,
+      "p_win": 0.0003,
+      "p_podium": 0.004,
+      "p_top6": 0.0901,
+      "p_top10": 0.5119,
+      "p_no_points": 0.3325,
+      "position_distribution": [
+        0.0003,
+        0.00096,
+        0.00278,
+        0.00852,
+        0.02518,
+        0.05234,
+        0.09088,
+        0.11622,
+        0.11582,
+        0.09888,
+        0.07064,
+        0.05292,
+        0.04024,
+        0.03308,
+        0.0306,
+        0.02888,
+        0.02642,
+        0.0217,
+        0.01462,
+        0.00904,
+        0.00362,
+        0.00078,
+        0.15558
+      ]
+    },
+    {
+      "name": "Franco Colapinto",
+      "abbr": "COL",
+      "team_idx": 7,
+      "lambda": -1.3800171815742823,
+      "sigma_drv": 1.0,
+      "chaos_alpha": null,
+      "p_dnf": 0.15833333333333333,
+      "ep_race": -0.2,
+      "ep_sprint": 0.0,
+      "ep_total": -0.2,
+      "std_dev": 4.98,
+      "p_win": 0.0001,
+      "p_podium": 0.0016,
+      "p_top6": 0.0489,
+      "p_top10": 0.4032,
+      "p_no_points": 0.4306,
+      "position_distribution": [
+        8e-05,
+        0.00012,
+        0.00136,
+        0.00428,
+        0.0125,
+        0.0306,
+        0.05872,
+        0.0864,
+        0.10504,
+        0.10412,
+        0.0912,
+        0.07206,
+        0.05544,
+        0.0473,
+        0.03972,
+        0.03408,
+        0.0306,
+        0.02624,
+        0.01774,
+        0.0112,
+        0.00432,
+        0.00074,
+        0.16614
+      ]
+    },
+    {
+      "name": "Gabriel Bortoleto",
+      "abbr": "BOR",
+      "team_idx": 5,
+      "lambda": -2.0693703009116513,
+      "sigma_drv": 1.0,
+      "chaos_alpha": null,
+      "p_dnf": 0.1357142857142857,
+      "ep_race": -0.48,
+      "ep_sprint": 0.0,
+      "ep_total": -0.48,
+      "std_dev": 4.37,
+      "p_win": 0.0,
+      "p_podium": 0.0006,
+      "p_top6": 0.0269,
+      "p_top10": 0.3045,
+      "p_no_points": 0.5511,
+      "position_distribution": [
+        2e-05,
+        4e-05,
+        0.0005,
+        0.0019,
+        0.0065,
+        0.01794,
+        0.0357,
+        0.06032,
+        0.0835,
+        0.09808,
+        0.10098,
+        0.08996,
+        0.07624,
+        0.06466,
+        0.05674,
+        0.04922,
+        0.0406,
+        0.03218,
+        0.02254,
+        0.01234,
+        0.00464,
+        0.00102,
+        0.14438
+      ]
+    },
+    {
+      "name": "Nico H\u00fclkenberg",
+      "abbr": "HUL",
+      "team_idx": 5,
+      "lambda": -2.1007504710296128,
+      "sigma_drv": 1.0,
+      "chaos_alpha": null,
+      "p_dnf": 0.15833333333333333,
+      "ep_race": -0.73,
+      "ep_sprint": 0.0,
+      "ep_total": -0.73,
+      "std_dev": 4.55,
+      "p_win": 0.0001,
+      "p_podium": 0.0006,
+      "p_top6": 0.0257,
+      "p_top10": 0.2942,
+      "p_no_points": 0.5407,
+      "position_distribution": [
+        6e-05,
+        4e-05,
+        0.00054,
+        0.002,
+        0.00646,
+        0.01664,
+        0.03356,
+        0.0583,
+        0.07986,
+        0.0967,
+        0.09612,
+        0.0877,
+        0.07694,
+        0.06468,
+        0.05534,
+        0.04728,
+        0.03966,
+        0.03278,
+        0.0226,
+        0.01188,
+        0.0047,
+        0.00098,
+        0.16518
+      ]
+    },
+    {
+      "name": "Oliver Bearman",
+      "abbr": "BEA",
+      "team_idx": 6,
+      "lambda": -2.3171487354400666,
+      "sigma_drv": 1.0,
+      "chaos_alpha": null,
+      "p_dnf": 0.17272727272727273,
+      "ep_race": -1.06,
+      "ep_sprint": 0.0,
+      "ep_total": -1.06,
+      "std_dev": 4.59,
+      "p_win": 0.0,
+      "p_podium": 0.0006,
+      "p_top6": 0.0205,
+      "p_top10": 0.253,
+      "p_no_points": 0.5635,
+      "position_distribution": [
+        0.0,
+        0.0001,
+        0.00052,
+        0.00132,
+        0.00568,
+        0.01284,
+        0.02754,
+        0.04798,
+        0.07172,
+        0.08532,
+        0.09274,
+        0.09072,
+        0.08036,
+        0.06924,
+        0.05958,
+        0.05292,
+        0.04358,
+        0.0325,
+        0.02342,
+        0.01266,
+        0.00488,
+        0.00086,
+        0.18352
+      ]
+    },
+    {
+      "name": "Carlos Sainz",
+      "abbr": "SAI",
+      "team_idx": 8,
+      "lambda": -3.4756338166291836,
+      "sigma_drv": 1.0,
+      "chaos_alpha": null,
+      "p_dnf": 0.15833333333333333,
+      "ep_race": -1.41,
+      "ep_sprint": 0.0,
+      "ep_total": -1.41,
+      "std_dev": 4.02,
+      "p_win": 0.0,
+      "p_podium": 0.0002,
+      "p_top6": 0.0049,
+      "p_top10": 0.1128,
+      "p_no_points": 0.7178,
+      "position_distribution": [
+        0.0,
+        2e-05,
+        0.00016,
+        0.00028,
+        0.001,
+        0.0034,
+        0.00858,
+        0.0192,
+        0.03072,
+        0.04948,
+        0.06722,
+        0.081,
+        0.0947,
+        0.10148,
+        0.09556,
+        0.0875,
+        0.0717,
+        0.05594,
+        0.03508,
+        0.01944,
+        0.00696,
+        0.00122,
+        0.16936
+      ]
+    },
+    {
+      "name": "Alexander Albon",
+      "abbr": "ALB",
+      "team_idx": 8,
+      "lambda": -3.4363111255935426,
+      "sigma_drv": 1.0,
+      "chaos_alpha": null,
+      "p_dnf": 0.17272727272727273,
+      "ep_race": -1.53,
+      "ep_sprint": 0.0,
+      "ep_total": -1.53,
+      "std_dev": 4.13,
+      "p_win": 0.0,
+      "p_podium": 0.0001,
+      "p_top6": 0.0051,
+      "p_top10": 0.1129,
+      "p_no_points": 0.7051,
+      "position_distribution": [
+        0.0,
+        2e-05,
+        6e-05,
+        0.0004,
+        0.00118,
+        0.00342,
+        0.00922,
+        0.01876,
+        0.03166,
+        0.04814,
+        0.0673,
+        0.08568,
+        0.09534,
+        0.09656,
+        0.0933,
+        0.08268,
+        0.07012,
+        0.05282,
+        0.03374,
+        0.01932,
+        0.00676,
+        0.00146,
+        0.18206
+      ]
+    },
+    {
+      "name": "Rafael Camara",
+      "abbr": "CAM",
+      "team_idx": 6,
+      "lambda": -2.9704578389940086,
+      "sigma_drv": 1.0,
+      "chaos_alpha": null,
+      "p_dnf": 0.19,
+      "ep_race": -1.56,
+      "ep_sprint": 0.0,
+      "ep_total": -1.56,
+      "std_dev": 4.42,
+      "p_win": 0.0,
+      "p_podium": 0.0002,
+      "p_top6": 0.0094,
+      "p_top10": 0.1608,
+      "p_no_points": 0.6394,
+      "position_distribution": [
+        0.0,
+        2e-05,
+        0.00014,
+        0.00062,
+        0.00222,
+        0.00644,
+        0.0143,
+        0.0274,
+        0.04514,
+        0.06448,
+        0.07912,
+        0.08572,
+        0.08978,
+        0.08584,
+        0.07842,
+        0.06796,
+        0.05748,
+        0.04304,
+        0.0292,
+        0.01598,
+        0.0056,
+        0.0013,
+        0.1998
+      ]
+    },
+    {
+      "name": "Sergio P\u00e9rez",
+      "abbr": "PER",
+      "team_idx": 9,
+      "lambda": -4.148519866357129,
+      "sigma_drv": 1.0,
+      "chaos_alpha": null,
+      "p_dnf": 0.19,
+      "ep_race": -1.82,
+      "ep_sprint": 0.0,
+      "ep_total": -1.82,
+      "std_dev": 4.12,
+      "p_win": 0.0,
+      "p_podium": 0.0,
+      "p_top6": 0.0028,
+      "p_top10": 0.0609,
+      "p_no_points": 0.7423,
+      "position_distribution": [
+        0.0,
+        2e-05,
+        0.0,
+        0.00026,
+        0.00052,
+        0.00196,
+        0.00396,
+        0.00862,
+        0.0172,
+        0.0284,
+        0.04582,
+        0.06498,
+        0.08254,
+        0.09974,
+        0.10464,
+        0.10512,
+        0.0914,
+        0.07016,
+        0.04518,
+        0.0223,
+        0.00888,
+        0.00158,
+        0.19672
+      ]
+    },
+    {
+      "name": "Valtteri Bottas",
+      "abbr": "BOT",
+      "team_idx": 9,
+      "lambda": -4.111283509606753,
+      "sigma_drv": 1.0,
+      "chaos_alpha": null,
+      "p_dnf": 0.34545454545454546,
+      "ep_race": -3.42,
+      "ep_sprint": 0.0,
+      "ep_total": -3.42,
+      "std_dev": 4.92,
+      "p_win": 0.0,
+      "p_podium": 0.0,
+      "p_top6": 0.002,
+      "p_top10": 0.0484,
+      "p_no_points": 0.5978,
+      "position_distribution": [
+        0.0,
+        0.0,
+        2e-05,
+        0.0001,
+        0.0004,
+        0.00146,
+        0.00372,
+        0.00784,
+        0.01272,
+        0.02214,
+        0.03682,
+        0.05034,
+        0.06362,
+        0.0762,
+        0.084,
+        0.08278,
+        0.07384,
+        0.05838,
+        0.04026,
+        0.02198,
+        0.00782,
+        0.0018,
+        0.35376
+      ]
+    },
+    {
+      "name": "Fernando Alonso",
+      "abbr": "ALO",
+      "team_idx": 10,
+      "lambda": -3.55787580170901,
+      "sigma_drv": 1.0,
+      "chaos_alpha": null,
+      "p_dnf": 0.43181818181818177,
+      "ep_race": -3.98,
+      "ep_sprint": 0.0,
+      "ep_total": -3.98,
+      "std_dev": 5.15,
+      "p_win": 0.0,
+      "p_podium": 0.0001,
+      "p_top6": 0.0032,
+      "p_top10": 0.0729,
+      "p_no_points": 0.5108,
+      "position_distribution": [
+        0.0,
+        2e-05,
+        4e-05,
+        0.00018,
+        0.00064,
+        0.00234,
+        0.0056,
+        0.01114,
+        0.02062,
+        0.03232,
+        0.04236,
+        0.05456,
+        0.06522,
+        0.06698,
+        0.0643,
+        0.06428,
+        0.05584,
+        0.04344,
+        0.02976,
+        0.01598,
+        0.0068,
+        0.00132,
+        0.41626
+      ]
+    },
+    {
+      "name": "Lance Stroll",
+      "abbr": "STR",
+      "team_idx": 10,
+      "lambda": -3.6220680765260456,
+      "sigma_drv": 1.0,
+      "chaos_alpha": null,
+      "p_dnf": 0.6576923076923077,
+      "ep_race": -4.7,
+      "ep_sprint": 0.0,
+      "ep_total": -4.7,
+      "std_dev": 5.21,
+      "p_win": 0.0,
+      "p_podium": 0.0001,
+      "p_top6": 0.0033,
+      "p_top10": 0.0621,
+      "p_no_points": 0.4526,
+      "position_distribution": [
+        0.0,
+        2e-05,
+        4e-05,
+        0.00016,
+        0.0008,
+        0.00224,
+        0.00418,
+        0.01084,
+        0.01676,
+        0.02704,
+        0.03808,
+        0.0475,
+        0.05554,
+        0.05896,
+        0.06216,
+        0.05568,
+        0.04788,
+        0.03758,
+        0.02702,
+        0.01498,
+        0.00574,
+        0.00146,
+        0.48534
+      ]
+    }
+  ],
+  "top_lineups": [
+    {
+      "rank": 1,
+      "picks": [
+        {
+          "slot": 1,
+          "name": "Max Verstappen",
+          "abbr": "VER",
+          "team_idx": 2,
+          "ep_base": 14.0,
+          "slot_bonus_ev": 3.422
+        },
+        {
+          "slot": 2,
+          "name": "Andrea Kimi Antonelli",
+          "abbr": "ANT",
+          "team_idx": 0,
+          "ep_base": 13.49,
+          "slot_bonus_ev": 1.97
+        },
+        {
+          "slot": 3,
+          "name": "George Russell",
+          "abbr": "RUS",
+          "team_idx": 0,
+          "ep_base": 9.85,
+          "slot_bonus_ev": 1.574
+        },
+        {
+          "slot": 4,
+          "name": "Lando Norris",
+          "abbr": "NOR",
+          "team_idx": 1,
+          "ep_base": 9.74,
+          "slot_bonus_ev": 1.299
+        },
+        {
+          "slot": 5,
+          "name": "Oscar Piastri",
+          "abbr": "PIA",
+          "team_idx": 1,
+          "ep_base": 8.02,
+          "slot_bonus_ev": 1.319
+        }
+      ],
+      "ep_base_total": 55.1,
+      "ep_bonus_total": 9.584,
+      "ep_grand_total": 64.68,
+      "exact_pos_bonus": 10
+    },
+    {
+      "rank": 2,
+      "picks": [
+        {
+          "slot": 1,
+          "name": "Max Verstappen",
+          "abbr": "VER",
+          "team_idx": 2,
+          "ep_base": 14.0,
+          "slot_bonus_ev": 3.422
+        },
+        {
+          "slot": 2,
+          "name": "Andrea Kimi Antonelli",
+          "abbr": "ANT",
+          "team_idx": 0,
+          "ep_base": 13.49,
+          "slot_bonus_ev": 1.97
+        },
+        {
+          "slot": 3,
+          "name": "George Russell",
+          "abbr": "RUS",
+          "team_idx": 0,
+          "ep_base": 9.85,
+          "slot_bonus_ev": 1.574
+        },
+        {
+          "slot": 4,
+          "name": "Lando Norris",
+          "abbr": "NOR",
+          "team_idx": 1,
+          "ep_base": 9.74,
+          "slot_bonus_ev": 1.299
+        },
+        {
+          "slot": 5,
+          "name": "Isack Hadjar",
+          "abbr": "HAD",
+          "team_idx": 2,
+          "ep_base": 7.32,
+          "slot_bonus_ev": 1.39
+        }
+      ],
+      "ep_base_total": 54.4,
+      "ep_bonus_total": 9.655,
+      "ep_grand_total": 64.06,
+      "exact_pos_bonus": 10
+    },
+    {
+      "rank": 3,
+      "picks": [
+        {
+          "slot": 1,
+          "name": "Max Verstappen",
+          "abbr": "VER",
+          "team_idx": 2,
+          "ep_base": 14.0,
+          "slot_bonus_ev": 3.422
+        },
+        {
+          "slot": 2,
+          "name": "Andrea Kimi Antonelli",
+          "abbr": "ANT",
+          "team_idx": 0,
+          "ep_base": 13.49,
+          "slot_bonus_ev": 1.97
+        },
+        {
+          "slot": 3,
+          "name": "George Russell",
+          "abbr": "RUS",
+          "team_idx": 0,
+          "ep_base": 9.85,
+          "slot_bonus_ev": 1.574
+        },
+        {
+          "slot": 4,
+          "name": "Lando Norris",
+          "abbr": "NOR",
+          "team_idx": 1,
+          "ep_base": 9.74,
+          "slot_bonus_ev": 1.299
+        },
+        {
+          "slot": 5,
+          "name": "Charles Leclerc",
+          "abbr": "LEC",
+          "team_idx": 3,
+          "ep_base": 7.12,
+          "slot_bonus_ev": 1.41
+        }
+      ],
+      "ep_base_total": 54.2,
+      "ep_bonus_total": 9.675,
+      "ep_grand_total": 63.88,
+      "exact_pos_bonus": 10
+    },
+    {
+      "rank": 4,
+      "picks": [
+        {
+          "slot": 1,
+          "name": "Max Verstappen",
+          "abbr": "VER",
+          "team_idx": 2,
+          "ep_base": 14.0,
+          "slot_bonus_ev": 3.422
+        },
+        {
+          "slot": 2,
+          "name": "Andrea Kimi Antonelli",
+          "abbr": "ANT",
+          "team_idx": 0,
+          "ep_base": 13.49,
+          "slot_bonus_ev": 1.97
+        },
+        {
+          "slot": 3,
+          "name": "George Russell",
+          "abbr": "RUS",
+          "team_idx": 0,
+          "ep_base": 9.85,
+          "slot_bonus_ev": 1.574
+        },
+        {
+          "slot": 4,
+          "name": "Lando Norris",
+          "abbr": "NOR",
+          "team_idx": 1,
+          "ep_base": 9.74,
+          "slot_bonus_ev": 1.299
+        },
+        {
+          "slot": 5,
+          "name": "Lewis Hamilton",
+          "abbr": "HAM",
+          "team_idx": 3,
+          "ep_base": 7.13,
+          "slot_bonus_ev": 1.397
+        }
+      ],
+      "ep_base_total": 54.21,
+      "ep_bonus_total": 9.662,
+      "ep_grand_total": 63.87,
+      "exact_pos_bonus": 10
+    },
+    {
+      "rank": 5,
+      "picks": [
+        {
+          "slot": 1,
+          "name": "Max Verstappen",
+          "abbr": "VER",
+          "team_idx": 2,
+          "ep_base": 14.0,
+          "slot_bonus_ev": 3.422
+        },
+        {
+          "slot": 2,
+          "name": "Andrea Kimi Antonelli",
+          "abbr": "ANT",
+          "team_idx": 0,
+          "ep_base": 13.49,
+          "slot_bonus_ev": 1.97
+        },
+        {
+          "slot": 3,
+          "name": "George Russell",
+          "abbr": "RUS",
+          "team_idx": 0,
+          "ep_base": 9.85,
+          "slot_bonus_ev": 1.574
+        },
+        {
+          "slot": 4,
+          "name": "Oscar Piastri",
+          "abbr": "PIA",
+          "team_idx": 1,
+          "ep_base": 8.02,
+          "slot_bonus_ev": 1.442
+        },
+        {
+          "slot": 5,
+          "name": "Isack Hadjar",
+          "abbr": "HAD",
+          "team_idx": 2,
+          "ep_base": 7.32,
+          "slot_bonus_ev": 1.39
+        }
+      ],
+      "ep_base_total": 52.68,
+      "ep_bonus_total": 9.798,
+      "ep_grand_total": 62.48,
+      "exact_pos_bonus": 10
+    },
+    {
+      "rank": 6,
+      "picks": [
+        {
+          "slot": 1,
+          "name": "Max Verstappen",
+          "abbr": "VER",
+          "team_idx": 2,
+          "ep_base": 14.0,
+          "slot_bonus_ev": 3.422
+        },
+        {
+          "slot": 2,
+          "name": "Andrea Kimi Antonelli",
+          "abbr": "ANT",
+          "team_idx": 0,
+          "ep_base": 13.49,
+          "slot_bonus_ev": 1.97
+        },
+        {
+          "slot": 3,
+          "name": "Lando Norris",
+          "abbr": "NOR",
+          "team_idx": 1,
+          "ep_base": 9.74,
+          "slot_bonus_ev": 1.534
+        },
+        {
+          "slot": 4,
+          "name": "Oscar Piastri",
+          "abbr": "PIA",
+          "team_idx": 1,
+          "ep_base": 8.02,
+          "slot_bonus_ev": 1.442
+        },
+        {
+          "slot": 5,
+          "name": "Isack Hadjar",
+          "abbr": "HAD",
+          "team_idx": 2,
+          "ep_base": 7.32,
+          "slot_bonus_ev": 1.39
+        }
+      ],
+      "ep_base_total": 52.57,
+      "ep_bonus_total": 9.758,
+      "ep_grand_total": 62.33,
+      "exact_pos_bonus": 10
+    },
+    {
+      "rank": 7,
+      "picks": [
+        {
+          "slot": 1,
+          "name": "Max Verstappen",
+          "abbr": "VER",
+          "team_idx": 2,
+          "ep_base": 14.0,
+          "slot_bonus_ev": 3.422
+        },
+        {
+          "slot": 2,
+          "name": "Andrea Kimi Antonelli",
+          "abbr": "ANT",
+          "team_idx": 0,
+          "ep_base": 13.49,
+          "slot_bonus_ev": 1.97
+        },
+        {
+          "slot": 3,
+          "name": "George Russell",
+          "abbr": "RUS",
+          "team_idx": 0,
+          "ep_base": 9.85,
+          "slot_bonus_ev": 1.574
+        },
+        {
+          "slot": 4,
+          "name": "Oscar Piastri",
+          "abbr": "PIA",
+          "team_idx": 1,
+          "ep_base": 8.02,
+          "slot_bonus_ev": 1.442
+        },
+        {
+          "slot": 5,
+          "name": "Charles Leclerc",
+          "abbr": "LEC",
+          "team_idx": 3,
+          "ep_base": 7.12,
+          "slot_bonus_ev": 1.41
+        }
+      ],
+      "ep_base_total": 52.48,
+      "ep_bonus_total": 9.818,
+      "ep_grand_total": 62.3,
+      "exact_pos_bonus": 10
+    },
+    {
+      "rank": 8,
+      "picks": [
+        {
+          "slot": 1,
+          "name": "Max Verstappen",
+          "abbr": "VER",
+          "team_idx": 2,
+          "ep_base": 14.0,
+          "slot_bonus_ev": 3.422
+        },
+        {
+          "slot": 2,
+          "name": "Andrea Kimi Antonelli",
+          "abbr": "ANT",
+          "team_idx": 0,
+          "ep_base": 13.49,
+          "slot_bonus_ev": 1.97
+        },
+        {
+          "slot": 3,
+          "name": "George Russell",
+          "abbr": "RUS",
+          "team_idx": 0,
+          "ep_base": 9.85,
+          "slot_bonus_ev": 1.574
+        },
+        {
+          "slot": 4,
+          "name": "Oscar Piastri",
+          "abbr": "PIA",
+          "team_idx": 1,
+          "ep_base": 8.02,
+          "slot_bonus_ev": 1.442
+        },
+        {
+          "slot": 5,
+          "name": "Lewis Hamilton",
+          "abbr": "HAM",
+          "team_idx": 3,
+          "ep_base": 7.13,
+          "slot_bonus_ev": 1.397
+        }
+      ],
+      "ep_base_total": 52.49,
+      "ep_bonus_total": 9.805,
+      "ep_grand_total": 62.3,
+      "exact_pos_bonus": 10
+    },
+    {
+      "rank": 9,
+      "picks": [
+        {
+          "slot": 1,
+          "name": "Max Verstappen",
+          "abbr": "VER",
+          "team_idx": 2,
+          "ep_base": 14.0,
+          "slot_bonus_ev": 3.422
+        },
+        {
+          "slot": 2,
+          "name": "Andrea Kimi Antonelli",
+          "abbr": "ANT",
+          "team_idx": 0,
+          "ep_base": 13.49,
+          "slot_bonus_ev": 1.97
+        },
+        {
+          "slot": 3,
+          "name": "Lando Norris",
+          "abbr": "NOR",
+          "team_idx": 1,
+          "ep_base": 9.74,
+          "slot_bonus_ev": 1.534
+        },
+        {
+          "slot": 4,
+          "name": "Oscar Piastri",
+          "abbr": "PIA",
+          "team_idx": 1,
+          "ep_base": 8.02,
+          "slot_bonus_ev": 1.442
+        },
+        {
+          "slot": 5,
+          "name": "Charles Leclerc",
+          "abbr": "LEC",
+          "team_idx": 3,
+          "ep_base": 7.12,
+          "slot_bonus_ev": 1.41
+        }
+      ],
+      "ep_base_total": 52.37,
+      "ep_bonus_total": 9.777,
+      "ep_grand_total": 62.15,
+      "exact_pos_bonus": 10
+    },
+    {
+      "rank": 10,
+      "picks": [
+        {
+          "slot": 1,
+          "name": "Max Verstappen",
+          "abbr": "VER",
+          "team_idx": 2,
+          "ep_base": 14.0,
+          "slot_bonus_ev": 3.422
+        },
+        {
+          "slot": 2,
+          "name": "Andrea Kimi Antonelli",
+          "abbr": "ANT",
+          "team_idx": 0,
+          "ep_base": 13.49,
+          "slot_bonus_ev": 1.97
+        },
+        {
+          "slot": 3,
+          "name": "Lando Norris",
+          "abbr": "NOR",
+          "team_idx": 1,
+          "ep_base": 9.74,
+          "slot_bonus_ev": 1.534
+        },
+        {
+          "slot": 4,
+          "name": "Oscar Piastri",
+          "abbr": "PIA",
+          "team_idx": 1,
+          "ep_base": 8.02,
+          "slot_bonus_ev": 1.442
+        },
+        {
+          "slot": 5,
+          "name": "Lewis Hamilton",
+          "abbr": "HAM",
+          "team_idx": 3,
+          "ep_base": 7.13,
+          "slot_bonus_ev": 1.397
+        }
+      ],
+      "ep_base_total": 52.38,
+      "ep_bonus_total": 9.765,
+      "ep_grand_total": 62.14,
+      "exact_pos_bonus": 10
+    }
+  ],
+  "top_lineups_race": null,
+  "top_lineups_sprint": null,
+  "fit": {
+    "method": "Powell",
+    "converged": false,
+    "final_loss": 0.17296908224087276,
+    "n_evals": 3518,
+    "n_steps": 8,
+    "elapsed_seconds": 99.5,
+    "n_sims_per_eval": 10000,
+    "n_params": 22,
+    "team_reg": 0.005,
+    "smoothness_reg": 0.0001,
+    "sigma_drv_reg": null,
+    "chaos_alpha_drv_reg": null,
+    "fit_sigma_drv": false,
+    "fit_chaos_alpha_drv": false,
+    "market_weights": {
+      "win": 16.0,
+      "podium": 1.0,
+      "top5": 1.0,
+      "top6": 1.0,
+      "top10": 1.0
+    },
+    "message": "Maximum number of iterations has been exceeded.",
+    "loss_history": [
+      {
+        "eval": 1,
+        "loss": 0.52905,
+        "data": 0.471921,
+        "team": 0.03426,
+        "shrink": 0.022869,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2,
+        "loss": 0.52905,
+        "data": 0.471921,
+        "team": 0.03426,
+        "shrink": 0.022869,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3,
+        "loss": 0.920857,
+        "data": 0.84599,
+        "team": 0.050807,
+        "shrink": 0.02406,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 4,
+        "loss": 1.506892,
+        "data": 1.456879,
+        "team": 0.028666,
+        "shrink": 0.021347,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 5,
+        "loss": 0.742647,
+        "data": 0.691385,
+        "team": 0.029033,
+        "shrink": 0.022229,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 6,
+        "loss": 0.569953,
+        "data": 0.507252,
+        "team": 0.0394,
+        "shrink": 0.023302,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 7,
+        "loss": 0.526935,
+        "data": 0.46886,
+        "team": 0.035126,
+        "shrink": 0.022949,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 8,
+        "loss": 0.526577,
+        "data": 0.468599,
+        "team": 0.035037,
+        "shrink": 0.022941,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 9,
+        "loss": 0.526919,
+        "data": 0.469165,
+        "team": 0.034832,
+        "shrink": 0.022923,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 10,
+        "loss": 0.526724,
+        "data": 0.468832,
+        "team": 0.034957,
+        "shrink": 0.022934,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 11,
+        "loss": 0.526577,
+        "data": 0.468599,
+        "team": 0.035037,
+        "shrink": 0.022941,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 12,
+        "loss": 0.848811,
+        "data": 0.797075,
+        "team": 0.027835,
+        "shrink": 0.023901,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 13,
+        "loss": 0.762358,
+        "data": 0.672696,
+        "team": 0.067869,
+        "shrink": 0.021793,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 14,
+        "loss": 0.576412,
+        "data": 0.509481,
+        "team": 0.044487,
+        "shrink": 0.022444,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 15,
+        "loss": 0.560746,
+        "data": 0.506356,
+        "team": 0.031106,
+        "shrink": 0.023285,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 16,
+        "loss": 0.527544,
+        "data": 0.468723,
+        "team": 0.035941,
+        "shrink": 0.02288,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 17,
+        "loss": 0.526594,
+        "data": 0.468544,
+        "team": 0.035115,
+        "shrink": 0.022936,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 18,
+        "loss": 0.526472,
+        "data": 0.468552,
+        "team": 0.034974,
+        "shrink": 0.022946,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 19,
+        "loss": 0.532738,
+        "data": 0.476337,
+        "team": 0.033329,
+        "shrink": 0.023072,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 20,
+        "loss": 0.528157,
+        "data": 0.470842,
+        "team": 0.034321,
+        "shrink": 0.022994,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 21,
+        "loss": 0.527129,
+        "data": 0.469444,
+        "team": 0.034721,
+        "shrink": 0.022964,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 22,
+        "loss": 0.526738,
+        "data": 0.468909,
+        "team": 0.034877,
+        "shrink": 0.022953,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 23,
+        "loss": 0.526505,
+        "data": 0.46862,
+        "team": 0.034937,
+        "shrink": 0.022948,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 24,
+        "loss": 0.526534,
+        "data": 0.46862,
+        "team": 0.034968,
+        "shrink": 0.022946,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 25,
+        "loss": 0.526493,
+        "data": 0.468551,
+        "team": 0.034998,
+        "shrink": 0.022944,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 26,
+        "loss": 0.526501,
+        "data": 0.468576,
+        "team": 0.03498,
+        "shrink": 0.022945,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 27,
+        "loss": 0.526472,
+        "data": 0.468552,
+        "team": 0.034974,
+        "shrink": 0.022946,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 28,
+        "loss": 0.666038,
+        "data": 0.610727,
+        "team": 0.031574,
+        "shrink": 0.023737,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 29,
+        "loss": 0.654589,
+        "data": 0.570863,
+        "team": 0.061656,
+        "shrink": 0.02207,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 30,
+        "loss": 0.552612,
+        "data": 0.487985,
+        "team": 0.042076,
+        "shrink": 0.022552,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 31,
+        "loss": 0.543167,
+        "data": 0.487446,
+        "team": 0.032495,
+        "shrink": 0.023225,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 32,
+        "loss": 0.527556,
+        "data": 0.46913,
+        "team": 0.035524,
+        "shrink": 0.022902,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 33,
+        "loss": 0.526565,
+        "data": 0.468881,
+        "team": 0.034717,
+        "shrink": 0.022968,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 34,
+        "loss": 0.526329,
+        "data": 0.468476,
+        "team": 0.034902,
+        "shrink": 0.022952,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 35,
+        "loss": 0.526655,
+        "data": 0.468841,
+        "team": 0.034858,
+        "shrink": 0.022955,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 36,
+        "loss": 0.52635,
+        "data": 0.468471,
+        "team": 0.034929,
+        "shrink": 0.022949,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 37,
+        "loss": 0.526305,
+        "data": 0.468445,
+        "team": 0.034909,
+        "shrink": 0.022951,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 38,
+        "loss": 0.526344,
+        "data": 0.468478,
+        "team": 0.034916,
+        "shrink": 0.022951,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 39,
+        "loss": 0.526305,
+        "data": 0.468445,
+        "team": 0.034909,
+        "shrink": 0.022951,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 40,
+        "loss": 0.85654,
+        "data": 0.77163,
+        "team": 0.06075,
+        "shrink": 0.024159,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 41,
+        "loss": 1.665525,
+        "data": 1.629846,
+        "team": 0.014278,
+        "shrink": 0.021401,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 42,
+        "loss": 0.76813,
+        "data": 0.721891,
+        "team": 0.023939,
+        "shrink": 0.0223,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 43,
+        "loss": 0.539667,
+        "data": 0.472677,
+        "team": 0.043599,
+        "shrink": 0.02339,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 44,
+        "loss": 0.517525,
+        "data": 0.456258,
+        "team": 0.038147,
+        "shrink": 0.02312,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 45,
+        "loss": 0.517409,
+        "data": 0.456493,
+        "team": 0.037813,
+        "shrink": 0.023103,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 46,
+        "loss": 0.517507,
+        "data": 0.456905,
+        "team": 0.037514,
+        "shrink": 0.023088,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 47,
+        "loss": 0.517409,
+        "data": 0.456493,
+        "team": 0.037813,
+        "shrink": 0.023103,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 48,
+        "loss": 0.832159,
+        "data": 0.756962,
+        "team": 0.051136,
+        "shrink": 0.024061,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 49,
+        "loss": 0.733543,
+        "data": 0.674149,
+        "team": 0.037436,
+        "shrink": 0.021957,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 50,
+        "loss": 0.556852,
+        "data": 0.499667,
+        "team": 0.034579,
+        "shrink": 0.022606,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 60,
+        "loss": 0.541007,
+        "data": 0.479898,
+        "team": 0.037806,
+        "shrink": 0.023303,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 70,
+        "loss": 0.503668,
+        "data": 0.443979,
+        "team": 0.037083,
+        "shrink": 0.022607,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 80,
+        "loss": 0.502473,
+        "data": 0.439627,
+        "team": 0.040337,
+        "shrink": 0.022509,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 90,
+        "loss": 0.441608,
+        "data": 0.36071,
+        "team": 0.059175,
+        "shrink": 0.021722,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 100,
+        "loss": 0.43465,
+        "data": 0.355753,
+        "team": 0.056542,
+        "shrink": 0.022356,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 110,
+        "loss": 0.41731,
+        "data": 0.341134,
+        "team": 0.054482,
+        "shrink": 0.021694,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 120,
+        "loss": 0.391654,
+        "data": 0.318122,
+        "team": 0.052163,
+        "shrink": 0.02137,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 130,
+        "loss": 0.3655,
+        "data": 0.274917,
+        "team": 0.068419,
+        "shrink": 0.022165,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 140,
+        "loss": 0.355806,
+        "data": 0.269581,
+        "team": 0.064224,
+        "shrink": 0.022001,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 150,
+        "loss": 0.335905,
+        "data": 0.25681,
+        "team": 0.057047,
+        "shrink": 0.022048,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 160,
+        "loss": 0.314441,
+        "data": 0.228893,
+        "team": 0.062863,
+        "shrink": 0.022686,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 170,
+        "loss": 0.294429,
+        "data": 0.199382,
+        "team": 0.070513,
+        "shrink": 0.024533,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 180,
+        "loss": 0.274303,
+        "data": 0.191019,
+        "team": 0.058654,
+        "shrink": 0.02463,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 190,
+        "loss": 0.286008,
+        "data": 0.197413,
+        "team": 0.06085,
+        "shrink": 0.027745,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 200,
+        "loss": 0.187705,
+        "data": 0.11883,
+        "team": 0.044782,
+        "shrink": 0.024093,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 210,
+        "loss": 0.187721,
+        "data": 0.118635,
+        "team": 0.044998,
+        "shrink": 0.024087,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 220,
+        "loss": 0.187568,
+        "data": 0.118624,
+        "team": 0.044846,
+        "shrink": 0.024098,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 230,
+        "loss": 0.187555,
+        "data": 0.11859,
+        "team": 0.044869,
+        "shrink": 0.024096,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 240,
+        "loss": 0.187717,
+        "data": 0.119199,
+        "team": 0.044443,
+        "shrink": 0.024075,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 250,
+        "loss": 0.429155,
+        "data": 0.360285,
+        "team": 0.045898,
+        "shrink": 0.022971,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 260,
+        "loss": 0.187506,
+        "data": 0.118606,
+        "team": 0.044808,
+        "shrink": 0.024093,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 270,
+        "loss": 0.197881,
+        "data": 0.127859,
+        "team": 0.045672,
+        "shrink": 0.024351,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 280,
+        "loss": 0.187489,
+        "data": 0.118589,
+        "team": 0.044807,
+        "shrink": 0.024093,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 290,
+        "loss": 0.1875,
+        "data": 0.1186,
+        "team": 0.044808,
+        "shrink": 0.024091,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 300,
+        "loss": 0.196844,
+        "data": 0.136077,
+        "team": 0.036408,
+        "shrink": 0.02436,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 310,
+        "loss": 0.187435,
+        "data": 0.118564,
+        "team": 0.044777,
+        "shrink": 0.024093,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 320,
+        "loss": 0.184193,
+        "data": 0.114781,
+        "team": 0.045324,
+        "shrink": 0.024088,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 330,
+        "loss": 0.225524,
+        "data": 0.151555,
+        "team": 0.04892,
+        "shrink": 0.025048,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 340,
+        "loss": 0.183848,
+        "data": 0.11449,
+        "team": 0.045307,
+        "shrink": 0.024051,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 350,
+        "loss": 0.183591,
+        "data": 0.114298,
+        "team": 0.045275,
+        "shrink": 0.024018,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 360,
+        "loss": 0.267087,
+        "data": 0.195385,
+        "team": 0.047211,
+        "shrink": 0.02449,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 370,
+        "loss": 0.181838,
+        "data": 0.112249,
+        "team": 0.045222,
+        "shrink": 0.024367,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 380,
+        "loss": 0.180355,
+        "data": 0.111521,
+        "team": 0.044663,
+        "shrink": 0.024171,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 390,
+        "loss": 0.181894,
+        "data": 0.111311,
+        "team": 0.045955,
+        "shrink": 0.024629,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 400,
+        "loss": 0.176482,
+        "data": 0.10718,
+        "team": 0.044551,
+        "shrink": 0.024752,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 410,
+        "loss": 0.176031,
+        "data": 0.106872,
+        "team": 0.044287,
+        "shrink": 0.024873,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 420,
+        "loss": 0.175514,
+        "data": 0.106351,
+        "team": 0.044184,
+        "shrink": 0.02498,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 430,
+        "loss": 0.175263,
+        "data": 0.105945,
+        "team": 0.044198,
+        "shrink": 0.02512,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 440,
+        "loss": 0.174859,
+        "data": 0.105935,
+        "team": 0.043815,
+        "shrink": 0.025109,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 450,
+        "loss": 0.174857,
+        "data": 0.105926,
+        "team": 0.043821,
+        "shrink": 0.025109,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 460,
+        "loss": 0.175844,
+        "data": 0.106226,
+        "team": 0.044559,
+        "shrink": 0.025059,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 470,
+        "loss": 0.174855,
+        "data": 0.105926,
+        "team": 0.04382,
+        "shrink": 0.025109,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 480,
+        "loss": 0.175157,
+        "data": 0.105996,
+        "team": 0.044075,
+        "shrink": 0.025086,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 490,
+        "loss": 0.174848,
+        "data": 0.105926,
+        "team": 0.043811,
+        "shrink": 0.02511,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 500,
+        "loss": 0.174872,
+        "data": 0.105916,
+        "team": 0.043844,
+        "shrink": 0.025112,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 510,
+        "loss": 0.419336,
+        "data": 0.350429,
+        "team": 0.044929,
+        "shrink": 0.023978,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 520,
+        "loss": 0.17485,
+        "data": 0.105926,
+        "team": 0.043814,
+        "shrink": 0.02511,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 530,
+        "loss": 0.174843,
+        "data": 0.105918,
+        "team": 0.043814,
+        "shrink": 0.02511,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 540,
+        "loss": 0.174884,
+        "data": 0.105966,
+        "team": 0.043812,
+        "shrink": 0.025106,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 550,
+        "loss": 0.174873,
+        "data": 0.105953,
+        "team": 0.043823,
+        "shrink": 0.025098,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 560,
+        "loss": 0.256347,
+        "data": 0.13652,
+        "team": 0.095556,
+        "shrink": 0.024271,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 570,
+        "loss": 0.174841,
+        "data": 0.105908,
+        "team": 0.043826,
+        "shrink": 0.025106,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 580,
+        "loss": 0.188058,
+        "data": 0.118379,
+        "team": 0.044552,
+        "shrink": 0.025127,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 590,
+        "loss": 0.174798,
+        "data": 0.105885,
+        "team": 0.043807,
+        "shrink": 0.025107,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 600,
+        "loss": 0.174781,
+        "data": 0.105871,
+        "team": 0.043803,
+        "shrink": 0.025107,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 610,
+        "loss": 0.174802,
+        "data": 0.10589,
+        "team": 0.043803,
+        "shrink": 0.025109,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 620,
+        "loss": 0.174781,
+        "data": 0.105871,
+        "team": 0.043803,
+        "shrink": 0.025107,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 630,
+        "loss": 0.174621,
+        "data": 0.106118,
+        "team": 0.043365,
+        "shrink": 0.025138,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 640,
+        "loss": 0.174581,
+        "data": 0.106121,
+        "team": 0.043319,
+        "shrink": 0.025141,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 650,
+        "loss": 0.185541,
+        "data": 0.110874,
+        "team": 0.049314,
+        "shrink": 0.025352,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 660,
+        "loss": 0.174557,
+        "data": 0.106111,
+        "team": 0.043306,
+        "shrink": 0.02514,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 670,
+        "loss": 0.17462,
+        "data": 0.105973,
+        "team": 0.043512,
+        "shrink": 0.025136,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 680,
+        "loss": 0.174545,
+        "data": 0.106104,
+        "team": 0.043301,
+        "shrink": 0.02514,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 690,
+        "loss": 0.174254,
+        "data": 0.105667,
+        "team": 0.043326,
+        "shrink": 0.025261,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 700,
+        "loss": 0.174182,
+        "data": 0.105339,
+        "team": 0.043561,
+        "shrink": 0.025283,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 710,
+        "loss": 0.174154,
+        "data": 0.105316,
+        "team": 0.043527,
+        "shrink": 0.025311,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 720,
+        "loss": 0.173823,
+        "data": 0.104759,
+        "team": 0.043583,
+        "shrink": 0.02548,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 730,
+        "loss": 0.173749,
+        "data": 0.104695,
+        "team": 0.043518,
+        "shrink": 0.025536,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 740,
+        "loss": 0.185427,
+        "data": 0.110813,
+        "team": 0.049566,
+        "shrink": 0.025048,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 750,
+        "loss": 0.183429,
+        "data": 0.111081,
+        "team": 0.046577,
+        "shrink": 0.025771,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 760,
+        "loss": 0.173497,
+        "data": 0.104258,
+        "team": 0.043506,
+        "shrink": 0.025733,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 770,
+        "loss": 0.233837,
+        "data": 0.158656,
+        "team": 0.049002,
+        "shrink": 0.026179,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 780,
+        "loss": 0.173473,
+        "data": 0.104208,
+        "team": 0.04353,
+        "shrink": 0.025735,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 790,
+        "loss": 0.173497,
+        "data": 0.104253,
+        "team": 0.043507,
+        "shrink": 0.025736,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 800,
+        "loss": 0.173475,
+        "data": 0.104213,
+        "team": 0.043528,
+        "shrink": 0.025735,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 810,
+        "loss": 0.173468,
+        "data": 0.104205,
+        "team": 0.043528,
+        "shrink": 0.025735,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 820,
+        "loss": 0.173719,
+        "data": 0.104364,
+        "team": 0.043629,
+        "shrink": 0.025725,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 830,
+        "loss": 0.173475,
+        "data": 0.104213,
+        "team": 0.043527,
+        "shrink": 0.025735,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 840,
+        "loss": 0.173585,
+        "data": 0.104453,
+        "team": 0.043403,
+        "shrink": 0.025729,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 850,
+        "loss": 0.173468,
+        "data": 0.104205,
+        "team": 0.043528,
+        "shrink": 0.025735,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 860,
+        "loss": 0.17406,
+        "data": 0.10521,
+        "team": 0.043159,
+        "shrink": 0.025691,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 870,
+        "loss": 0.173468,
+        "data": 0.104205,
+        "team": 0.043528,
+        "shrink": 0.025735,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 880,
+        "loss": 0.173474,
+        "data": 0.104213,
+        "team": 0.043527,
+        "shrink": 0.025735,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 890,
+        "loss": 0.173474,
+        "data": 0.104213,
+        "team": 0.043527,
+        "shrink": 0.025735,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 900,
+        "loss": 0.173562,
+        "data": 0.104319,
+        "team": 0.043521,
+        "shrink": 0.025722,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 910,
+        "loss": 0.173467,
+        "data": 0.104205,
+        "team": 0.043527,
+        "shrink": 0.025735,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 920,
+        "loss": 0.255141,
+        "data": 0.180552,
+        "team": 0.048113,
+        "shrink": 0.026476,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 930,
+        "loss": 0.173485,
+        "data": 0.104223,
+        "team": 0.043526,
+        "shrink": 0.025736,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 940,
+        "loss": 0.259347,
+        "data": 0.208192,
+        "team": 0.024645,
+        "shrink": 0.026509,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 950,
+        "loss": 0.173621,
+        "data": 0.104384,
+        "team": 0.043502,
+        "shrink": 0.025735,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 960,
+        "loss": 0.173504,
+        "data": 0.104243,
+        "team": 0.043527,
+        "shrink": 0.025735,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 970,
+        "loss": 0.197283,
+        "data": 0.121017,
+        "team": 0.050401,
+        "shrink": 0.025865,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 980,
+        "loss": 0.173461,
+        "data": 0.104152,
+        "team": 0.043574,
+        "shrink": 0.025736,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 990,
+        "loss": 0.173502,
+        "data": 0.104187,
+        "team": 0.043588,
+        "shrink": 0.025727,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1000,
+        "loss": 0.173451,
+        "data": 0.104131,
+        "team": 0.043584,
+        "shrink": 0.025736,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1010,
+        "loss": 0.173605,
+        "data": 0.104155,
+        "team": 0.043724,
+        "shrink": 0.025727,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1020,
+        "loss": 0.204009,
+        "data": 0.130099,
+        "team": 0.048493,
+        "shrink": 0.025416,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1030,
+        "loss": 0.173502,
+        "data": 0.10419,
+        "team": 0.043579,
+        "shrink": 0.025733,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1040,
+        "loss": 0.183562,
+        "data": 0.108061,
+        "team": 0.049557,
+        "shrink": 0.025945,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1050,
+        "loss": 0.173431,
+        "data": 0.104116,
+        "team": 0.043578,
+        "shrink": 0.025737,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1060,
+        "loss": 0.177803,
+        "data": 0.105285,
+        "team": 0.046822,
+        "shrink": 0.025696,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1070,
+        "loss": 0.173427,
+        "data": 0.104111,
+        "team": 0.043578,
+        "shrink": 0.025737,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1080,
+        "loss": 0.173459,
+        "data": 0.104159,
+        "team": 0.043574,
+        "shrink": 0.025727,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1090,
+        "loss": 0.204229,
+        "data": 0.110165,
+        "team": 0.06712,
+        "shrink": 0.026944,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1100,
+        "loss": 0.173428,
+        "data": 0.104111,
+        "team": 0.04358,
+        "shrink": 0.025737,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1110,
+        "loss": 0.193415,
+        "data": 0.110217,
+        "team": 0.056098,
+        "shrink": 0.027101,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1120,
+        "loss": 0.173424,
+        "data": 0.104111,
+        "team": 0.043578,
+        "shrink": 0.025734,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1130,
+        "loss": 0.173439,
+        "data": 0.104101,
+        "team": 0.043591,
+        "shrink": 0.025747,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1140,
+        "loss": 0.173449,
+        "data": 0.104138,
+        "team": 0.043579,
+        "shrink": 0.025732,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1150,
+        "loss": 0.173426,
+        "data": 0.104115,
+        "team": 0.043579,
+        "shrink": 0.025732,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1160,
+        "loss": 0.173421,
+        "data": 0.104104,
+        "team": 0.043573,
+        "shrink": 0.025744,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1170,
+        "loss": 0.173446,
+        "data": 0.104082,
+        "team": 0.043576,
+        "shrink": 0.025788,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1180,
+        "loss": 0.176258,
+        "data": 0.104446,
+        "team": 0.045584,
+        "shrink": 0.026229,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1190,
+        "loss": 0.173387,
+        "data": 0.104009,
+        "team": 0.043592,
+        "shrink": 0.025787,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1200,
+        "loss": 0.173378,
+        "data": 0.104041,
+        "team": 0.043551,
+        "shrink": 0.025787,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1210,
+        "loss": 0.173425,
+        "data": 0.10407,
+        "team": 0.043567,
+        "shrink": 0.025788,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1220,
+        "loss": 0.463512,
+        "data": 0.400688,
+        "team": 0.03606,
+        "shrink": 0.026764,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1230,
+        "loss": 0.173367,
+        "data": 0.104037,
+        "team": 0.043544,
+        "shrink": 0.025787,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1240,
+        "loss": 0.173374,
+        "data": 0.104036,
+        "team": 0.043552,
+        "shrink": 0.025786,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1250,
+        "loss": 0.173374,
+        "data": 0.104036,
+        "team": 0.043552,
+        "shrink": 0.025786,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1260,
+        "loss": 0.173367,
+        "data": 0.104029,
+        "team": 0.043552,
+        "shrink": 0.025786,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1270,
+        "loss": 0.173402,
+        "data": 0.104274,
+        "team": 0.043319,
+        "shrink": 0.025809,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1280,
+        "loss": 0.173393,
+        "data": 0.104057,
+        "team": 0.04355,
+        "shrink": 0.025786,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1290,
+        "loss": 0.173375,
+        "data": 0.104037,
+        "team": 0.043552,
+        "shrink": 0.025786,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1300,
+        "loss": 1.164818,
+        "data": 1.122653,
+        "team": 0.018,
+        "shrink": 0.024164,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1310,
+        "loss": 0.173405,
+        "data": 0.104071,
+        "team": 0.043548,
+        "shrink": 0.025786,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1320,
+        "loss": 0.173404,
+        "data": 0.104066,
+        "team": 0.043552,
+        "shrink": 0.025786,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1330,
+        "loss": 0.173367,
+        "data": 0.104029,
+        "team": 0.043552,
+        "shrink": 0.025786,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1340,
+        "loss": 0.173378,
+        "data": 0.104104,
+        "team": 0.043494,
+        "shrink": 0.02578,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1350,
+        "loss": 0.173374,
+        "data": 0.104036,
+        "team": 0.043551,
+        "shrink": 0.025786,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1360,
+        "loss": 0.173374,
+        "data": 0.104036,
+        "team": 0.043552,
+        "shrink": 0.025786,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1370,
+        "loss": 0.173374,
+        "data": 0.104036,
+        "team": 0.043552,
+        "shrink": 0.025786,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1380,
+        "loss": 0.173367,
+        "data": 0.104029,
+        "team": 0.043552,
+        "shrink": 0.025786,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1390,
+        "loss": 0.173458,
+        "data": 0.104127,
+        "team": 0.043549,
+        "shrink": 0.025782,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1400,
+        "loss": 0.191685,
+        "data": 0.120565,
+        "team": 0.045699,
+        "shrink": 0.025421,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1410,
+        "loss": 0.173365,
+        "data": 0.10403,
+        "team": 0.04355,
+        "shrink": 0.025784,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1420,
+        "loss": 0.188894,
+        "data": 0.103273,
+        "team": 0.06022,
+        "shrink": 0.025401,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1430,
+        "loss": 0.173365,
+        "data": 0.10403,
+        "team": 0.043551,
+        "shrink": 0.025784,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1440,
+        "loss": 0.173365,
+        "data": 0.10403,
+        "team": 0.043551,
+        "shrink": 0.025784,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1450,
+        "loss": 0.173365,
+        "data": 0.10403,
+        "team": 0.04355,
+        "shrink": 0.025784,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1460,
+        "loss": 0.173365,
+        "data": 0.10403,
+        "team": 0.04355,
+        "shrink": 0.025784,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1470,
+        "loss": 0.173405,
+        "data": 0.104087,
+        "team": 0.043534,
+        "shrink": 0.025784,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1480,
+        "loss": 0.225191,
+        "data": 0.142021,
+        "team": 0.056467,
+        "shrink": 0.026703,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1490,
+        "loss": 0.173373,
+        "data": 0.104038,
+        "team": 0.04355,
+        "shrink": 0.025785,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1500,
+        "loss": 0.173364,
+        "data": 0.10403,
+        "team": 0.04355,
+        "shrink": 0.025784,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1510,
+        "loss": 0.173531,
+        "data": 0.104067,
+        "team": 0.04369,
+        "shrink": 0.025774,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1520,
+        "loss": 0.181205,
+        "data": 0.109628,
+        "team": 0.045497,
+        "shrink": 0.02608,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1530,
+        "loss": 0.201551,
+        "data": 0.133991,
+        "team": 0.041945,
+        "shrink": 0.025615,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1540,
+        "loss": 0.173317,
+        "data": 0.104011,
+        "team": 0.043512,
+        "shrink": 0.025795,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1550,
+        "loss": 0.173312,
+        "data": 0.103992,
+        "team": 0.043525,
+        "shrink": 0.025795,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1560,
+        "loss": 0.173333,
+        "data": 0.103986,
+        "team": 0.043553,
+        "shrink": 0.025795,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1570,
+        "loss": 0.173312,
+        "data": 0.103992,
+        "team": 0.043525,
+        "shrink": 0.025795,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1580,
+        "loss": 0.194922,
+        "data": 0.110474,
+        "team": 0.057279,
+        "shrink": 0.02717,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1590,
+        "loss": 0.17331,
+        "data": 0.103992,
+        "team": 0.043524,
+        "shrink": 0.025794,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1600,
+        "loss": 0.173344,
+        "data": 0.104116,
+        "team": 0.043442,
+        "shrink": 0.025786,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1610,
+        "loss": 0.19376,
+        "data": 0.119631,
+        "team": 0.048925,
+        "shrink": 0.025204,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1620,
+        "loss": 0.173302,
+        "data": 0.103971,
+        "team": 0.043534,
+        "shrink": 0.025797,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1630,
+        "loss": 0.173315,
+        "data": 0.103985,
+        "team": 0.043535,
+        "shrink": 0.025795,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1640,
+        "loss": 0.173364,
+        "data": 0.104058,
+        "team": 0.043529,
+        "shrink": 0.025777,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1650,
+        "loss": 0.175436,
+        "data": 0.103926,
+        "team": 0.045168,
+        "shrink": 0.026342,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1660,
+        "loss": 0.173287,
+        "data": 0.103948,
+        "team": 0.043534,
+        "shrink": 0.025805,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1670,
+        "loss": 0.173339,
+        "data": 0.103998,
+        "team": 0.04355,
+        "shrink": 0.02579,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1680,
+        "loss": 0.173281,
+        "data": 0.103942,
+        "team": 0.043534,
+        "shrink": 0.025805,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1690,
+        "loss": 0.173297,
+        "data": 0.103951,
+        "team": 0.043537,
+        "shrink": 0.025808,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1700,
+        "loss": 0.182823,
+        "data": 0.11032,
+        "team": 0.046663,
+        "shrink": 0.025839,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1710,
+        "loss": 0.173992,
+        "data": 0.104818,
+        "team": 0.043352,
+        "shrink": 0.025822,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1720,
+        "loss": 0.173254,
+        "data": 0.104031,
+        "team": 0.043421,
+        "shrink": 0.025803,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1730,
+        "loss": 0.208597,
+        "data": 0.143064,
+        "team": 0.03938,
+        "shrink": 0.026153,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1740,
+        "loss": 0.173258,
+        "data": 0.104034,
+        "team": 0.043422,
+        "shrink": 0.025802,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1750,
+        "loss": 0.173249,
+        "data": 0.10403,
+        "team": 0.043418,
+        "shrink": 0.025802,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1760,
+        "loss": 0.173249,
+        "data": 0.10403,
+        "team": 0.043418,
+        "shrink": 0.025802,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1770,
+        "loss": 0.173249,
+        "data": 0.10403,
+        "team": 0.043418,
+        "shrink": 0.025802,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1780,
+        "loss": 0.186946,
+        "data": 0.119537,
+        "team": 0.04132,
+        "shrink": 0.026089,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1790,
+        "loss": 0.340015,
+        "data": 0.284514,
+        "team": 0.030356,
+        "shrink": 0.025145,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1800,
+        "loss": 0.173153,
+        "data": 0.104127,
+        "team": 0.043203,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1810,
+        "loss": 0.173156,
+        "data": 0.104127,
+        "team": 0.043206,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1820,
+        "loss": 0.173151,
+        "data": 0.104122,
+        "team": 0.043206,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1830,
+        "loss": 0.173151,
+        "data": 0.104122,
+        "team": 0.043206,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1840,
+        "loss": 0.173879,
+        "data": 0.105207,
+        "team": 0.042889,
+        "shrink": 0.025784,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1850,
+        "loss": 0.173121,
+        "data": 0.104093,
+        "team": 0.043205,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1860,
+        "loss": 0.173122,
+        "data": 0.104093,
+        "team": 0.043206,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1870,
+        "loss": 0.173122,
+        "data": 0.104093,
+        "team": 0.043206,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1880,
+        "loss": 0.173122,
+        "data": 0.104093,
+        "team": 0.043206,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1890,
+        "loss": 0.173423,
+        "data": 0.104346,
+        "team": 0.043229,
+        "shrink": 0.025849,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1900,
+        "loss": 0.173113,
+        "data": 0.104085,
+        "team": 0.043205,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1910,
+        "loss": 0.17318,
+        "data": 0.10415,
+        "team": 0.043204,
+        "shrink": 0.025826,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1920,
+        "loss": 0.173113,
+        "data": 0.104085,
+        "team": 0.043205,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1930,
+        "loss": 0.255149,
+        "data": 0.135238,
+        "team": 0.094937,
+        "shrink": 0.024974,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1940,
+        "loss": 0.173136,
+        "data": 0.104097,
+        "team": 0.043217,
+        "shrink": 0.025822,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1950,
+        "loss": 0.173113,
+        "data": 0.104085,
+        "team": 0.043206,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1960,
+        "loss": 0.173151,
+        "data": 0.104122,
+        "team": 0.043205,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1970,
+        "loss": 0.173151,
+        "data": 0.104122,
+        "team": 0.043205,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1980,
+        "loss": 0.186284,
+        "data": 0.116188,
+        "team": 0.044262,
+        "shrink": 0.025835,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 1990,
+        "loss": 0.173129,
+        "data": 0.1041,
+        "team": 0.043206,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2000,
+        "loss": 0.178026,
+        "data": 0.108291,
+        "team": 0.044057,
+        "shrink": 0.025678,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2010,
+        "loss": 0.173124,
+        "data": 0.104097,
+        "team": 0.043205,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2020,
+        "loss": 0.173112,
+        "data": 0.104085,
+        "team": 0.043205,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2030,
+        "loss": 0.173475,
+        "data": 0.1041,
+        "team": 0.043579,
+        "shrink": 0.025797,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2040,
+        "loss": 0.202209,
+        "data": 0.128821,
+        "team": 0.047891,
+        "shrink": 0.025497,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2050,
+        "loss": 0.1731,
+        "data": 0.104065,
+        "team": 0.043213,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2060,
+        "loss": 0.200867,
+        "data": 0.133593,
+        "team": 0.041632,
+        "shrink": 0.025642,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2070,
+        "loss": 0.173095,
+        "data": 0.104059,
+        "team": 0.043214,
+        "shrink": 0.025822,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2080,
+        "loss": 0.173097,
+        "data": 0.104063,
+        "team": 0.043212,
+        "shrink": 0.025822,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2090,
+        "loss": 0.246345,
+        "data": 0.174384,
+        "team": 0.045656,
+        "shrink": 0.026306,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2100,
+        "loss": 0.173127,
+        "data": 0.104094,
+        "team": 0.043211,
+        "shrink": 0.025822,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2110,
+        "loss": 0.173125,
+        "data": 0.104091,
+        "team": 0.043212,
+        "shrink": 0.025822,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2120,
+        "loss": 0.173151,
+        "data": 0.104056,
+        "team": 0.043241,
+        "shrink": 0.025855,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2130,
+        "loss": 0.173093,
+        "data": 0.104059,
+        "team": 0.043212,
+        "shrink": 0.025822,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2140,
+        "loss": 0.175728,
+        "data": 0.108637,
+        "team": 0.041481,
+        "shrink": 0.02561,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2150,
+        "loss": 0.176429,
+        "data": 0.105182,
+        "team": 0.044956,
+        "shrink": 0.026291,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2160,
+        "loss": 0.173095,
+        "data": 0.103976,
+        "team": 0.04329,
+        "shrink": 0.025829,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2170,
+        "loss": 0.173095,
+        "data": 0.103976,
+        "team": 0.04329,
+        "shrink": 0.025829,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2180,
+        "loss": 0.173113,
+        "data": 0.103943,
+        "team": 0.04331,
+        "shrink": 0.02586,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2190,
+        "loss": 0.173082,
+        "data": 0.103962,
+        "team": 0.04329,
+        "shrink": 0.02583,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2200,
+        "loss": 0.173081,
+        "data": 0.103962,
+        "team": 0.04329,
+        "shrink": 0.025829,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2210,
+        "loss": 0.173091,
+        "data": 0.103973,
+        "team": 0.043291,
+        "shrink": 0.025827,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2220,
+        "loss": 0.175613,
+        "data": 0.104512,
+        "team": 0.044797,
+        "shrink": 0.026304,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2230,
+        "loss": 0.173084,
+        "data": 0.103966,
+        "team": 0.043289,
+        "shrink": 0.02583,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2240,
+        "loss": 0.173091,
+        "data": 0.103973,
+        "team": 0.04329,
+        "shrink": 0.025828,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2250,
+        "loss": 0.190522,
+        "data": 0.105835,
+        "team": 0.057437,
+        "shrink": 0.02725,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2260,
+        "loss": 0.173096,
+        "data": 0.103979,
+        "team": 0.043289,
+        "shrink": 0.025827,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2270,
+        "loss": 0.17308,
+        "data": 0.103962,
+        "team": 0.04329,
+        "shrink": 0.025828,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2280,
+        "loss": 0.173132,
+        "data": 0.104023,
+        "team": 0.043281,
+        "shrink": 0.025828,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2290,
+        "loss": 0.173079,
+        "data": 0.103962,
+        "team": 0.043289,
+        "shrink": 0.025828,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2300,
+        "loss": 0.173129,
+        "data": 0.10403,
+        "team": 0.043272,
+        "shrink": 0.025826,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2310,
+        "loss": 0.461868,
+        "data": 0.399252,
+        "team": 0.03581,
+        "shrink": 0.026805,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2320,
+        "loss": 0.173098,
+        "data": 0.103977,
+        "team": 0.043293,
+        "shrink": 0.025828,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2330,
+        "loss": 0.173086,
+        "data": 0.10397,
+        "team": 0.043288,
+        "shrink": 0.025828,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2340,
+        "loss": 0.173086,
+        "data": 0.10397,
+        "team": 0.043288,
+        "shrink": 0.025828,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2350,
+        "loss": 0.173086,
+        "data": 0.10397,
+        "team": 0.043288,
+        "shrink": 0.025828,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2360,
+        "loss": 0.190027,
+        "data": 0.122608,
+        "team": 0.041302,
+        "shrink": 0.026117,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2370,
+        "loss": 0.173063,
+        "data": 0.103956,
+        "team": 0.043278,
+        "shrink": 0.025829,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2380,
+        "loss": 0.173176,
+        "data": 0.104117,
+        "team": 0.043232,
+        "shrink": 0.025827,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2390,
+        "loss": 0.173063,
+        "data": 0.103956,
+        "team": 0.043279,
+        "shrink": 0.025829,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2400,
+        "loss": 0.173063,
+        "data": 0.103956,
+        "team": 0.043278,
+        "shrink": 0.025829,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2410,
+        "loss": 0.173063,
+        "data": 0.103956,
+        "team": 0.043278,
+        "shrink": 0.025829,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2420,
+        "loss": 0.419117,
+        "data": 0.349545,
+        "team": 0.044889,
+        "shrink": 0.024683,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2430,
+        "loss": 0.173143,
+        "data": 0.104082,
+        "team": 0.043238,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2440,
+        "loss": 0.173208,
+        "data": 0.104146,
+        "team": 0.043241,
+        "shrink": 0.02582,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2450,
+        "loss": 0.254669,
+        "data": 0.180237,
+        "team": 0.047867,
+        "shrink": 0.026566,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2460,
+        "loss": 0.173101,
+        "data": 0.104033,
+        "team": 0.043243,
+        "shrink": 0.025825,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2470,
+        "loss": 0.173068,
+        "data": 0.104,
+        "team": 0.043244,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2480,
+        "loss": 0.173054,
+        "data": 0.103986,
+        "team": 0.043244,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2490,
+        "loss": 0.173448,
+        "data": 0.104171,
+        "team": 0.043459,
+        "shrink": 0.025818,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2500,
+        "loss": 0.173066,
+        "data": 0.103998,
+        "team": 0.043244,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2510,
+        "loss": 0.173123,
+        "data": 0.104055,
+        "team": 0.043244,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2520,
+        "loss": 0.173091,
+        "data": 0.104023,
+        "team": 0.043244,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2530,
+        "loss": 0.173091,
+        "data": 0.104023,
+        "team": 0.043244,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2540,
+        "loss": 0.173096,
+        "data": 0.104015,
+        "team": 0.043256,
+        "shrink": 0.025825,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2550,
+        "loss": 0.173065,
+        "data": 0.103997,
+        "team": 0.043244,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2560,
+        "loss": 0.173054,
+        "data": 0.103986,
+        "team": 0.043244,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2570,
+        "loss": 0.173068,
+        "data": 0.104,
+        "team": 0.043244,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2580,
+        "loss": 0.173066,
+        "data": 0.103998,
+        "team": 0.043244,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2590,
+        "loss": 0.173054,
+        "data": 0.103986,
+        "team": 0.043244,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2600,
+        "loss": 0.173205,
+        "data": 0.104561,
+        "team": 0.042785,
+        "shrink": 0.025859,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2610,
+        "loss": 0.173057,
+        "data": 0.103986,
+        "team": 0.043247,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2620,
+        "loss": 0.222701,
+        "data": 0.139088,
+        "team": 0.056859,
+        "shrink": 0.026754,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2630,
+        "loss": 0.17306,
+        "data": 0.103992,
+        "team": 0.043243,
+        "shrink": 0.025825,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2640,
+        "loss": 0.178485,
+        "data": 0.111293,
+        "team": 0.041459,
+        "shrink": 0.025733,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2650,
+        "loss": 0.173065,
+        "data": 0.103997,
+        "team": 0.043244,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2660,
+        "loss": 0.173052,
+        "data": 0.103986,
+        "team": 0.043243,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2670,
+        "loss": 0.173057,
+        "data": 0.10399,
+        "team": 0.043243,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2680,
+        "loss": 0.173126,
+        "data": 0.104151,
+        "team": 0.043149,
+        "shrink": 0.025826,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2690,
+        "loss": 0.173053,
+        "data": 0.103986,
+        "team": 0.043243,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2700,
+        "loss": 0.173084,
+        "data": 0.104018,
+        "team": 0.043243,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2710,
+        "loss": 0.173052,
+        "data": 0.103986,
+        "team": 0.043243,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2720,
+        "loss": 0.173059,
+        "data": 0.103978,
+        "team": 0.043248,
+        "shrink": 0.025832,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2730,
+        "loss": 0.173053,
+        "data": 0.103986,
+        "team": 0.043243,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2740,
+        "loss": 0.173052,
+        "data": 0.103986,
+        "team": 0.043243,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2750,
+        "loss": 0.173078,
+        "data": 0.104117,
+        "team": 0.043146,
+        "shrink": 0.025815,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2760,
+        "loss": 0.192904,
+        "data": 0.110028,
+        "team": 0.055691,
+        "shrink": 0.027185,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2770,
+        "loss": 0.173052,
+        "data": 0.10399,
+        "team": 0.043235,
+        "shrink": 0.025826,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2780,
+        "loss": 0.173046,
+        "data": 0.103986,
+        "team": 0.043237,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2790,
+        "loss": 0.173046,
+        "data": 0.103986,
+        "team": 0.043237,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2800,
+        "loss": 0.17306,
+        "data": 0.104,
+        "team": 0.043237,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2810,
+        "loss": 0.173114,
+        "data": 0.104077,
+        "team": 0.043231,
+        "shrink": 0.025806,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2820,
+        "loss": 0.173048,
+        "data": 0.103989,
+        "team": 0.043236,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2830,
+        "loss": 0.173054,
+        "data": 0.103998,
+        "team": 0.04324,
+        "shrink": 0.025816,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2840,
+        "loss": 0.173057,
+        "data": 0.103997,
+        "team": 0.043236,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2850,
+        "loss": 0.173479,
+        "data": 0.10432,
+        "team": 0.043438,
+        "shrink": 0.025721,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2860,
+        "loss": 0.173056,
+        "data": 0.103997,
+        "team": 0.043237,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2870,
+        "loss": 0.173045,
+        "data": 0.103986,
+        "team": 0.043236,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2880,
+        "loss": 0.173045,
+        "data": 0.103986,
+        "team": 0.043236,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2890,
+        "loss": 0.190484,
+        "data": 0.105859,
+        "team": 0.05738,
+        "shrink": 0.027245,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2900,
+        "loss": 0.173044,
+        "data": 0.103986,
+        "team": 0.043236,
+        "shrink": 0.025822,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2910,
+        "loss": 0.173175,
+        "data": 0.104005,
+        "team": 0.043348,
+        "shrink": 0.025822,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2920,
+        "loss": 1.080785,
+        "data": 1.020402,
+        "team": 0.036142,
+        "shrink": 0.024241,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2930,
+        "loss": 0.173007,
+        "data": 0.103941,
+        "team": 0.043244,
+        "shrink": 0.025822,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2940,
+        "loss": 0.173005,
+        "data": 0.103941,
+        "team": 0.043242,
+        "shrink": 0.025822,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2950,
+        "loss": 0.173094,
+        "data": 0.104083,
+        "team": 0.043185,
+        "shrink": 0.025826,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2960,
+        "loss": 0.309297,
+        "data": 0.216665,
+        "team": 0.067724,
+        "shrink": 0.024907,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2970,
+        "loss": 0.173099,
+        "data": 0.104058,
+        "team": 0.043216,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2980,
+        "loss": 0.244656,
+        "data": 0.165298,
+        "team": 0.053079,
+        "shrink": 0.026279,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 2990,
+        "loss": 0.172991,
+        "data": 0.103929,
+        "team": 0.043238,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3000,
+        "loss": 0.172993,
+        "data": 0.103934,
+        "team": 0.043235,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3010,
+        "loss": 0.172985,
+        "data": 0.103929,
+        "team": 0.043233,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3020,
+        "loss": 0.173178,
+        "data": 0.104137,
+        "team": 0.043228,
+        "shrink": 0.025813,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3030,
+        "loss": 0.172985,
+        "data": 0.103929,
+        "team": 0.043232,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3040,
+        "loss": 0.254437,
+        "data": 0.180016,
+        "team": 0.047856,
+        "shrink": 0.026565,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3050,
+        "loss": 0.173039,
+        "data": 0.103982,
+        "team": 0.043232,
+        "shrink": 0.025825,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3060,
+        "loss": 0.172999,
+        "data": 0.103943,
+        "team": 0.043232,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3070,
+        "loss": 0.172999,
+        "data": 0.103943,
+        "team": 0.043232,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3080,
+        "loss": 0.172985,
+        "data": 0.103929,
+        "team": 0.043232,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3090,
+        "loss": 0.173624,
+        "data": 0.10569,
+        "team": 0.042077,
+        "shrink": 0.025857,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3100,
+        "loss": 0.173019,
+        "data": 0.103964,
+        "team": 0.043231,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3110,
+        "loss": 0.17302,
+        "data": 0.103964,
+        "team": 0.043232,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3120,
+        "loss": 0.173017,
+        "data": 0.103961,
+        "team": 0.043232,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3130,
+        "loss": 0.197203,
+        "data": 0.121596,
+        "team": 0.049649,
+        "shrink": 0.025959,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3140,
+        "loss": 0.173008,
+        "data": 0.103956,
+        "team": 0.043229,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3150,
+        "loss": 0.172982,
+        "data": 0.103926,
+        "team": 0.043233,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3160,
+        "loss": 0.173017,
+        "data": 0.10396,
+        "team": 0.043231,
+        "shrink": 0.025825,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3170,
+        "loss": 0.172982,
+        "data": 0.103926,
+        "team": 0.043233,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3180,
+        "loss": 0.172982,
+        "data": 0.103926,
+        "team": 0.043233,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3190,
+        "loss": 0.172982,
+        "data": 0.103926,
+        "team": 0.043233,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3200,
+        "loss": 0.173043,
+        "data": 0.103937,
+        "team": 0.043286,
+        "shrink": 0.02582,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3210,
+        "loss": 0.17299,
+        "data": 0.103934,
+        "team": 0.043232,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3220,
+        "loss": 0.173066,
+        "data": 0.103969,
+        "team": 0.043256,
+        "shrink": 0.025842,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3230,
+        "loss": 0.172982,
+        "data": 0.103926,
+        "team": 0.043232,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3240,
+        "loss": 0.173164,
+        "data": 0.104224,
+        "team": 0.043121,
+        "shrink": 0.025819,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3250,
+        "loss": 0.172978,
+        "data": 0.103917,
+        "team": 0.043237,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3260,
+        "loss": 0.173022,
+        "data": 0.103986,
+        "team": 0.043211,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3270,
+        "loss": 0.173012,
+        "data": 0.103952,
+        "team": 0.043237,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3280,
+        "loss": 0.173009,
+        "data": 0.103949,
+        "team": 0.043237,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3290,
+        "loss": 0.173009,
+        "data": 0.103949,
+        "team": 0.043237,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3300,
+        "loss": 0.175309,
+        "data": 0.105921,
+        "team": 0.043816,
+        "shrink": 0.025572,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3310,
+        "loss": 0.17298,
+        "data": 0.10392,
+        "team": 0.043236,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3320,
+        "loss": 0.17298,
+        "data": 0.10392,
+        "team": 0.043237,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3330,
+        "loss": 0.172977,
+        "data": 0.103917,
+        "team": 0.043237,
+        "shrink": 0.025824,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3340,
+        "loss": 0.172973,
+        "data": 0.103922,
+        "team": 0.043228,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3350,
+        "loss": 0.175764,
+        "data": 0.106085,
+        "team": 0.044105,
+        "shrink": 0.025574,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3360,
+        "loss": 0.172975,
+        "data": 0.103927,
+        "team": 0.043225,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3370,
+        "loss": 0.17297,
+        "data": 0.103922,
+        "team": 0.043225,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3380,
+        "loss": 0.17297,
+        "data": 0.103922,
+        "team": 0.043225,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3390,
+        "loss": 0.17297,
+        "data": 0.103922,
+        "team": 0.043225,
+        "shrink": 0.025823,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3400,
+        "loss": 0.175295,
+        "data": 0.103556,
+        "team": 0.045367,
+        "shrink": 0.026372,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3410,
+        "loss": 0.172972,
+        "data": 0.103928,
+        "team": 0.043224,
+        "shrink": 0.02582,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3420,
+        "loss": 0.187685,
+        "data": 0.104568,
+        "team": 0.055714,
+        "shrink": 0.027403,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3430,
+        "loss": 0.17298,
+        "data": 0.103934,
+        "team": 0.043225,
+        "shrink": 0.025821,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3440,
+        "loss": 0.172969,
+        "data": 0.103922,
+        "team": 0.043225,
+        "shrink": 0.025822,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3450,
+        "loss": 0.173058,
+        "data": 0.103999,
+        "team": 0.043276,
+        "shrink": 0.025783,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3460,
+        "loss": 0.17298,
+        "data": 0.103933,
+        "team": 0.043225,
+        "shrink": 0.025822,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3470,
+        "loss": 0.181307,
+        "data": 0.108531,
+        "team": 0.047583,
+        "shrink": 0.025193,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3480,
+        "loss": 0.172971,
+        "data": 0.103924,
+        "team": 0.043225,
+        "shrink": 0.025822,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3490,
+        "loss": 0.172969,
+        "data": 0.103922,
+        "team": 0.043225,
+        "shrink": 0.025822,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3500,
+        "loss": 0.17301,
+        "data": 0.103961,
+        "team": 0.043227,
+        "shrink": 0.025822,
+        "sigma": 0.0,
+        "alpha": 0.0
+      },
+      {
+        "eval": 3510,
+        "loss": 0.172969,
+        "data": 0.103922,
+        "team": 0.043225,
+        "shrink": 0.025822,
+        "sigma": 0.0,
+        "alpha": 0.0
+      }
+    ],
+    "step_losses": [
+      {
+        "step": 1,
+        "eval": 189,
+        "best_loss": 0.188199,
+        "elapsed": 5.4
+      },
+      {
+        "step": 2,
+        "eval": 438,
+        "best_loss": 0.174859,
+        "elapsed": 12.4
+      },
+      {
+        "step": 3,
+        "eval": 764,
+        "best_loss": 0.173475,
+        "elapsed": 21.6
+      },
+      {
+        "step": 4,
+        "eval": 1200,
+        "best_loss": 0.17337,
+        "elapsed": 33.9
+      },
+      {
+        "step": 5,
+        "eval": 1709,
+        "best_loss": 0.173263,
+        "elapsed": 48.4
+      },
+      {
+        "step": 6,
+        "eval": 2288,
+        "best_loss": 0.173079,
+        "elapsed": 64.7
+      },
+      {
+        "step": 7,
+        "eval": 2916,
+        "best_loss": 0.173005,
+        "elapsed": 82.4
+      },
+      {
+        "step": 8,
+        "eval": 3518,
+        "best_loss": 0.172969,
+        "elapsed": 99.4
+      }
+    ],
+    "residuals": [
+      {
+        "market": "win",
+        "driver_idx": 3,
+        "observed": 0.3343,
+        "model": 0.3366,
+        "residual": 0.0023,
+        "driver": "VER"
+      },
+      {
+        "market": "win",
+        "driver_idx": 0,
+        "observed": 0.3057,
+        "model": 0.3121,
+        "residual": 0.0063,
+        "driver": "ANT"
+      },
+      {
+        "market": "win",
+        "driver_idx": 4,
+        "observed": 0.0963,
+        "model": 0.1,
+        "residual": 0.0037,
+        "driver": "NOR"
+      },
+      {
+        "market": "win",
+        "driver_idx": 1,
+        "observed": 0.0963,
+        "model": 0.1032,
+        "residual": 0.0069,
+        "driver": "RUS"
+      },
+      {
+        "market": "win",
+        "driver_idx": 6,
+        "observed": 0.0416,
+        "model": 0.0323,
+        "residual": -0.0093,
+        "driver": "LEC"
+      },
+      {
+        "market": "win",
+        "driver_idx": 5,
+        "observed": 0.0416,
+        "model": 0.033,
+        "residual": -0.0086,
+        "driver": "HAM"
+      },
+      {
+        "market": "win",
+        "driver_idx": 7,
+        "observed": 0.0416,
+        "model": 0.0341,
+        "residual": -0.0075,
+        "driver": "HAD"
+      },
+      {
+        "market": "win",
+        "driver_idx": 2,
+        "observed": 0.0416,
+        "model": 0.047,
+        "residual": 0.0054,
+        "driver": "PIA"
+      },
+      {
+        "market": "win",
+        "driver_idx": 8,
+        "observed": 0.0002,
+        "model": 0.0007,
+        "residual": 0.0005,
+        "driver": "LAW"
+      },
+      {
+        "market": "win",
+        "driver_idx": 13,
+        "observed": 0.0002,
+        "model": 0.0002,
+        "residual": 0.0,
+        "driver": "GAS"
+      },
+      {
+        "market": "win",
+        "driver_idx": 21,
+        "observed": 0.0002,
+        "model": 0.0006,
+        "residual": 0.0004,
+        "driver": "LIN"
+      },
+      {
+        "market": "win",
+        "driver_idx": 12,
+        "observed": 0.0001,
+        "model": 0.0001,
+        "residual": 0.0,
+        "driver": "COL"
+      },
+      {
+        "market": "win",
+        "driver_idx": 11,
+        "observed": 0.0001,
+        "model": 0.0,
+        "residual": -0.0,
+        "driver": "HUL"
+      },
+      {
+        "market": "win",
+        "driver_idx": 10,
+        "observed": 0.0001,
+        "model": 0.0,
+        "residual": -0.0001,
+        "driver": "BEA"
+      },
+      {
+        "market": "win",
+        "driver_idx": 9,
+        "observed": 0.0001,
+        "model": 0.0,
+        "residual": -0.0001,
+        "driver": "BOR"
+      },
+      {
+        "market": "win",
+        "driver_idx": 15,
+        "observed": 0.0,
+        "model": 0.0,
+        "residual": -0.0,
+        "driver": "CAM"
+      },
+      {
+        "market": "win",
+        "driver_idx": 19,
+        "observed": 0.0,
+        "model": 0.0,
+        "residual": -0.0,
+        "driver": "ALO"
+      },
+      {
+        "market": "win",
+        "driver_idx": 16,
+        "observed": 0.0,
+        "model": 0.0,
+        "residual": -0.0,
+        "driver": "ALB"
+      },
+      {
+        "market": "win",
+        "driver_idx": 14,
+        "observed": 0.0,
+        "model": 0.0,
+        "residual": -0.0,
+        "driver": "SAI"
+      },
+      {
+        "market": "win",
+        "driver_idx": 20,
+        "observed": 0.0,
+        "model": 0.0,
+        "residual": -0.0,
+        "driver": "STR"
+      },
+      {
+        "market": "win",
+        "driver_idx": 17,
+        "observed": 0.0,
+        "model": 0.0,
+        "residual": -0.0,
+        "driver": "PER"
+      },
+      {
+        "market": "win",
+        "driver_idx": 18,
+        "observed": 0.0,
+        "model": 0.0,
+        "residual": -0.0,
+        "driver": "BOT"
+      },
+      {
+        "market": "podium",
+        "driver_idx": 0,
+        "observed": 0.6915,
+        "model": 0.6117,
+        "residual": -0.0798,
+        "driver": "ANT"
+      },
+      {
+        "market": "podium",
+        "driver_idx": 3,
+        "observed": 0.6915,
+        "model": 0.6257,
+        "residual": -0.0658,
+        "driver": "VER"
+      },
+      {
+        "market": "podium",
+        "driver_idx": 4,
+        "observed": 0.4116,
+        "model": 0.4025,
+        "residual": -0.0091,
+        "driver": "NOR"
+      },
+      {
+        "market": "podium",
+        "driver_idx": 1,
+        "observed": 0.3929,
+        "model": 0.4185,
+        "residual": 0.0256,
+        "driver": "RUS"
+      },
+      {
+        "market": "podium",
+        "driver_idx": 5,
+        "observed": 0.1921,
+        "model": 0.2085,
+        "residual": 0.0164,
+        "driver": "HAM"
+      },
+      {
+        "market": "podium",
+        "driver_idx": 7,
+        "observed": 0.1921,
+        "model": 0.2301,
+        "residual": 0.038,
+        "driver": "HAD"
+      },
+      {
+        "market": "podium",
+        "driver_idx": 6,
+        "observed": 0.1921,
+        "model": 0.2101,
+        "residual": 0.0181,
+        "driver": "LEC"
+      },
+      {
+        "market": "podium",
+        "driver_idx": 2,
+        "observed": 0.1921,
+        "model": 0.2649,
+        "residual": 0.0728,
+        "driver": "PIA"
+      },
+      {
+        "market": "podium",
+        "driver_idx": 21,
+        "observed": 0.0107,
+        "model": 0.009,
+        "residual": -0.0017,
+        "driver": "LIN"
+      },
+      {
+        "market": "podium",
+        "driver_idx": 8,
+        "observed": 0.0107,
+        "model": 0.0113,
+        "residual": 0.0006,
+        "driver": "LAW"
+      },
+      {
+        "market": "podium",
+        "driver_idx": 13,
+        "observed": 0.0034,
+        "model": 0.0039,
+        "residual": 0.0004,
+        "driver": "GAS"
+      },
+      {
+        "market": "podium",
+        "driver_idx": 16,
+        "observed": 0.0019,
+        "model": 0.0001,
+        "residual": -0.0018,
+        "driver": "ALB"
+      },
+      {
+        "market": "podium",
+        "driver_idx": 12,
+        "observed": 0.0019,
+        "model": 0.0015,
+        "residual": -0.0004,
+        "driver": "COL"
+      },
+      {
+        "market": "podium",
+        "driver_idx": 14,
+        "observed": 0.0019,
+        "model": 0.0001,
+        "residual": -0.0018,
+        "driver": "SAI"
+      },
+      {
+        "market": "podium",
+        "driver_idx": 15,
+        "observed": 0.0019,
+        "model": 0.0002,
+        "residual": -0.0017,
+        "driver": "CAM"
+      },
+      {
+        "market": "podium",
+        "driver_idx": 19,
+        "observed": 0.0019,
+        "model": 0.0001,
+        "residual": -0.0018,
+        "driver": "ALO"
+      },
+      {
+        "market": "podium",
+        "driver_idx": 9,
+        "observed": 0.0019,
+        "model": 0.0006,
+        "residual": -0.0013,
+        "driver": "BOR"
+      },
+      {
+        "market": "podium",
+        "driver_idx": 10,
+        "observed": 0.0019,
+        "model": 0.0007,
+        "residual": -0.0012,
+        "driver": "BEA"
+      },
+      {
+        "market": "podium",
+        "driver_idx": 11,
+        "observed": 0.0019,
+        "model": 0.0005,
+        "residual": -0.0015,
+        "driver": "HUL"
+      },
+      {
+        "market": "podium",
+        "driver_idx": 20,
+        "observed": 0.0017,
+        "model": 0.0,
+        "residual": -0.0017,
+        "driver": "STR"
+      },
+      {
+        "market": "podium",
+        "driver_idx": 18,
+        "observed": 0.0012,
+        "model": 0.0001,
+        "residual": -0.0011,
+        "driver": "BOT"
+      },
+      {
+        "market": "podium",
+        "driver_idx": 17,
+        "observed": 0.0012,
+        "model": 0.0,
+        "residual": -0.0011,
+        "driver": "PER"
+      },
+      {
+        "market": "top6",
+        "driver_idx": 0,
+        "observed": 0.7994,
+        "model": 0.7649,
+        "residual": -0.0346,
+        "driver": "ANT"
+      },
+      {
+        "market": "top6",
+        "driver_idx": 3,
+        "observed": 0.7994,
+        "model": 0.7678,
+        "residual": -0.0316,
+        "driver": "VER"
+      },
+      {
+        "market": "top6",
+        "driver_idx": 1,
+        "observed": 0.7614,
+        "model": 0.7075,
+        "residual": -0.0538,
+        "driver": "RUS"
+      },
+      {
+        "market": "top6",
+        "driver_idx": 4,
+        "observed": 0.7614,
+        "model": 0.6999,
+        "residual": -0.0614,
+        "driver": "NOR"
+      },
+      {
+        "market": "top6",
+        "driver_idx": 2,
+        "observed": 0.7138,
+        "model": 0.6472,
+        "residual": -0.0666,
+        "driver": "PIA"
+      },
+      {
+        "market": "top6",
+        "driver_idx": 5,
+        "observed": 0.5451,
+        "model": 0.6094,
+        "residual": 0.0643,
+        "driver": "HAM"
+      },
+      {
+        "market": "top6",
+        "driver_idx": 6,
+        "observed": 0.5451,
+        "model": 0.6094,
+        "residual": 0.0643,
+        "driver": "LEC"
+      },
+      {
+        "market": "top6",
+        "driver_idx": 7,
+        "observed": 0.4672,
+        "model": 0.6206,
+        "residual": 0.1534,
+        "driver": "HAD"
+      },
+      {
+        "market": "top6",
+        "driver_idx": 8,
+        "observed": 0.1428,
+        "model": 0.1749,
+        "residual": 0.0321,
+        "driver": "LAW"
+      },
+      {
+        "market": "top6",
+        "driver_idx": 21,
+        "observed": 0.1071,
+        "model": 0.1599,
+        "residual": 0.0529,
+        "driver": "LIN"
+      },
+      {
+        "market": "top6",
+        "driver_idx": 13,
+        "observed": 0.0952,
+        "model": 0.0894,
+        "residual": -0.0057,
+        "driver": "GAS"
+      },
+      {
+        "market": "top6",
+        "driver_idx": 12,
+        "observed": 0.0571,
+        "model": 0.05,
+        "residual": -0.0071,
+        "driver": "COL"
+      },
+      {
+        "market": "top6",
+        "driver_idx": 9,
+        "observed": 0.0408,
+        "model": 0.0251,
+        "residual": -0.0157,
+        "driver": "BOR"
+      },
+      {
+        "market": "top6",
+        "driver_idx": 11,
+        "observed": 0.0408,
+        "model": 0.0242,
+        "residual": -0.0166,
+        "driver": "HUL"
+      },
+      {
+        "market": "top6",
+        "driver_idx": 10,
+        "observed": 0.0329,
+        "model": 0.0192,
+        "residual": -0.0138,
+        "driver": "BEA"
+      },
+      {
+        "market": "top6",
+        "driver_idx": 15,
+        "observed": 0.0252,
+        "model": 0.0094,
+        "residual": -0.0158,
+        "driver": "CAM"
+      },
+      {
+        "market": "top6",
+        "driver_idx": 16,
+        "observed": 0.0209,
+        "model": 0.0053,
+        "residual": -0.0156,
+        "driver": "ALB"
+      },
+      {
+        "market": "top6",
+        "driver_idx": 14,
+        "observed": 0.0209,
+        "model": 0.0059,
+        "residual": -0.015,
+        "driver": "SAI"
+      },
+      {
+        "market": "top6",
+        "driver_idx": 20,
+        "observed": 0.0085,
+        "model": 0.0027,
+        "residual": -0.0058,
+        "driver": "STR"
+      },
+      {
+        "market": "top6",
+        "driver_idx": 19,
+        "observed": 0.0085,
+        "model": 0.0032,
+        "residual": -0.0053,
+        "driver": "ALO"
+      },
+      {
+        "market": "top6",
+        "driver_idx": 17,
+        "observed": 0.0034,
+        "model": 0.0026,
+        "residual": -0.0008,
+        "driver": "PER"
+      },
+      {
+        "market": "top6",
+        "driver_idx": 18,
+        "observed": 0.0034,
+        "model": 0.0017,
+        "residual": -0.0017,
+        "driver": "BOT"
+      },
+      {
+        "market": "top10",
+        "driver_idx": 0,
+        "observed": 0.8552,
+        "model": 0.8246,
+        "residual": -0.0306,
+        "driver": "ANT"
+      },
+      {
+        "market": "top10",
+        "driver_idx": 3,
+        "observed": 0.8552,
+        "model": 0.8232,
+        "residual": -0.032,
+        "driver": "VER"
+      },
+      {
+        "market": "top10",
+        "driver_idx": 1,
+        "observed": 0.8481,
+        "model": 0.8005,
+        "residual": -0.0476,
+        "driver": "RUS"
+      },
+      {
+        "market": "top10",
+        "driver_idx": 4,
+        "observed": 0.8481,
+        "model": 0.8004,
+        "residual": -0.0477,
+        "driver": "NOR"
+      },
+      {
+        "market": "top10",
+        "driver_idx": 2,
+        "observed": 0.8388,
+        "model": 0.7876,
+        "residual": -0.0512,
+        "driver": "PIA"
+      },
+      {
+        "market": "top10",
+        "driver_idx": 5,
+        "observed": 0.8261,
+        "model": 0.7798,
+        "residual": -0.0463,
+        "driver": "HAM"
+      },
+      {
+        "market": "top10",
+        "driver_idx": 6,
+        "observed": 0.8261,
+        "model": 0.78,
+        "residual": -0.046,
+        "driver": "LEC"
+      },
+      {
+        "market": "top10",
+        "driver_idx": 7,
+        "observed": 0.8178,
+        "model": 0.777,
+        "residual": -0.0408,
+        "driver": "HAD"
+      },
+      {
+        "market": "top10",
+        "driver_idx": 8,
+        "observed": 0.6491,
+        "model": 0.625,
+        "residual": -0.0241,
+        "driver": "LAW"
+      },
+      {
+        "market": "top10",
+        "driver_idx": 21,
+        "observed": 0.6058,
+        "model": 0.6126,
+        "residual": 0.0068,
+        "driver": "LIN"
+      },
+      {
+        "market": "top10",
+        "driver_idx": 13,
+        "observed": 0.5048,
+        "model": 0.5099,
+        "residual": 0.005,
+        "driver": "GAS"
+      },
+      {
+        "market": "top10",
+        "driver_idx": 12,
+        "observed": 0.3635,
+        "model": 0.4048,
+        "residual": 0.0413,
+        "driver": "COL"
+      },
+      {
+        "market": "top10",
+        "driver_idx": 9,
+        "observed": 0.2796,
+        "model": 0.3035,
+        "residual": 0.0239,
+        "driver": "BOR"
+      },
+      {
+        "market": "top10",
+        "driver_idx": 11,
+        "observed": 0.2596,
+        "model": 0.2894,
+        "residual": 0.0298,
+        "driver": "HUL"
+      },
+      {
+        "market": "top10",
+        "driver_idx": 10,
+        "observed": 0.2423,
+        "model": 0.2514,
+        "residual": 0.0091,
+        "driver": "BEA"
+      },
+      {
+        "market": "top10",
+        "driver_idx": 15,
+        "observed": 0.101,
+        "model": 0.1607,
+        "residual": 0.0597,
+        "driver": "CAM"
+      },
+      {
+        "market": "top10",
+        "driver_idx": 16,
+        "observed": 0.0826,
+        "model": 0.1154,
+        "residual": 0.0328,
+        "driver": "ALB"
+      },
+      {
+        "market": "top10",
+        "driver_idx": 14,
+        "observed": 0.0826,
+        "model": 0.1137,
+        "residual": 0.0311,
+        "driver": "SAI"
+      },
+      {
+        "market": "top10",
+        "driver_idx": 19,
+        "observed": 0.0433,
+        "model": 0.0709,
+        "residual": 0.0276,
+        "driver": "ALO"
+      },
+      {
+        "market": "top10",
+        "driver_idx": 20,
+        "observed": 0.0349,
+        "model": 0.0594,
+        "residual": 0.0244,
+        "driver": "STR"
+      },
+      {
+        "market": "top10",
+        "driver_idx": 18,
+        "observed": 0.0178,
+        "model": 0.049,
+        "residual": 0.0312,
+        "driver": "BOT"
+      },
+      {
+        "market": "top10",
+        "driver_idx": 17,
+        "observed": 0.0178,
+        "model": 0.0608,
+        "residual": 0.043,
+        "driver": "PER"
+      }
+    ],
+    "market_inputs": [
+      {
+        "market": "win",
+        "n_drivers": 22,
+        "drivers": [
+          "ANT",
+          "RUS",
+          "PIA",
+          "VER",
+          "NOR",
+          "HAM",
+          "LEC",
+          "HAD",
+          "LAW",
+          "BOR",
+          "BEA",
+          "HUL",
+          "COL",
+          "GAS",
+          "SAI",
+          "CAM",
+          "ALB",
+          "PER",
+          "BOT",
+          "ALO",
+          "STR",
+          "LIN"
+        ]
+      },
+      {
+        "market": "podium",
+        "n_drivers": 22,
+        "drivers": [
+          "ANT",
+          "RUS",
+          "PIA",
+          "VER",
+          "NOR",
+          "HAM",
+          "LEC",
+          "HAD",
+          "LAW",
+          "BOR",
+          "BEA",
+          "HUL",
+          "COL",
+          "GAS",
+          "SAI",
+          "CAM",
+          "ALB",
+          "PER",
+          "BOT",
+          "ALO",
+          "STR",
+          "LIN"
+        ]
+      },
+      {
+        "market": "top6",
+        "n_drivers": 22,
+        "drivers": [
+          "ANT",
+          "RUS",
+          "PIA",
+          "VER",
+          "NOR",
+          "HAM",
+          "LEC",
+          "HAD",
+          "LAW",
+          "BOR",
+          "BEA",
+          "HUL",
+          "COL",
+          "GAS",
+          "SAI",
+          "CAM",
+          "ALB",
+          "PER",
+          "BOT",
+          "ALO",
+          "STR",
+          "LIN"
+        ]
+      },
+      {
+        "market": "top10",
+        "n_drivers": 22,
+        "drivers": [
+          "ANT",
+          "RUS",
+          "PIA",
+          "VER",
+          "NOR",
+          "HAM",
+          "LEC",
+          "HAD",
+          "LAW",
+          "BOR",
+          "BEA",
+          "HUL",
+          "COL",
+          "GAS",
+          "SAI",
+          "CAM",
+          "ALB",
+          "PER",
+          "BOT",
+          "ALO",
+          "STR",
+          "LIN"
+        ]
+      },
+      {
+        "market": "dnf",
+        "n_drivers": 22,
+        "drivers": [
+          "ANT",
+          "RUS",
+          "PIA",
+          "VER",
+          "NOR",
+          "HAM",
+          "LEC",
+          "HAD",
+          "LAW",
+          "BOR",
+          "BEA",
+          "HUL",
+          "COL",
+          "GAS",
+          "SAI",
+          "CAM",
+          "ALB",
+          "PER",
+          "BOT",
+          "ALO",
+          "STR",
+          "LIN"
+        ]
+      }
+    ]
+  },
+  "fit_sprint": null
+}
